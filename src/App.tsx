@@ -1,24 +1,30 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Car, BookOpen, BarChart3 } from 'lucide-react';
+import { Car, Video, BookOpen, BarChart3 } from 'lucide-react';
 import { CORE_EXPRESSIONS } from './data/expressions';
 import type {
   AudioManifest,
   ExpressionItem,
   PlaylistMode,
   ProgressMap,
+  StreakState,
+  UserProfile,
 } from './types/expression';
 import { createEmptyProgress, storage } from './services/storage';
 import {
+  buildTodayAutoCourse,
+  completedRoundsCount,
   isDueForReview,
   markNextRoundComplete,
+  recordStudyMinutes,
   toggleRound,
 } from './services/srs';
 import { DrivePlayer } from './components/DrivePlayer';
+import { VideoTutorView } from './components/VideoTutorView';
 import { StudyView } from './components/StudyView';
 import { ProgressView } from './components/ProgressView';
 import { AddCustomModal } from './components/AddCustomModal';
 
-type Tab = 'drive' | 'study' | 'progress';
+type Tab = 'drive' | 'tutor' | 'study' | 'progress';
 
 export const App: React.FC = () => {
   const [tab, setTab] = useState<Tab>('drive');
@@ -26,8 +32,10 @@ export const App: React.FC = () => {
   const [customItems, setCustomItems] = useState<ExpressionItem[]>(() =>
     storage.loadCustomExpressions()
   );
+  const [profile, setProfile] = useState<UserProfile>(() => storage.loadProfile());
+  const [streak, setStreak] = useState<StreakState>(() => storage.loadStreak());
   const [audioManifest, setAudioManifest] = useState<AudioManifest | null>(null);
-  const [playlistMode, setPlaylistMode] = useState<PlaylistMode>('hd-only');
+  const [playlistMode, setPlaylistMode] = useState<PlaylistMode>('today-auto');
   const [selectedChapter, setSelectedChapter] = useState<number>(1);
   const [studyFocusId, setStudyFocusId] = useState<string | null>(null);
   const [showAddModal, setShowAddModal] = useState(false);
@@ -37,22 +45,27 @@ export const App: React.FC = () => {
     [customItems]
   );
 
-  // 오디오 매니페스트 로드 (생성된 MP3 목록 자동 인식)
+  const totalCompleted = useMemo(
+    () => allExpressions.filter((it) => completedRoundsCount(progress[it.id]) >= 1).length,
+    [allExpressions, progress]
+  );
+
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}audio/manifest.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((data: AudioManifest | null) => {
-        if (data) {
-          setAudioManifest(data);
-          if (data.availableDays.length === 0) {
-            setPlaylistMode('chapter');
-          }
-        } else {
-          setPlaylistMode('chapter');
-        }
+        if (data) setAudioManifest(data);
       })
-      .catch(() => setPlaylistMode('chapter'));
+      .catch(() => {});
   }, []);
+
+  const addStudyMinutes = (minutes: number) => {
+    setStreak((prev) => {
+      const next = recordStudyMinutes(prev, minutes);
+      storage.saveStreak(next);
+      return next;
+    });
+  };
 
   const updateProgress = (updater: (prev: ProgressMap) => ProgressMap) => {
     setProgress((prev) => {
@@ -67,6 +80,7 @@ export const App: React.FC = () => {
       ...prev,
       [id]: toggleRound(prev[id], roundIdx),
     }));
+    addStudyMinutes(1);
   };
 
   const handleAutoCompleteRound = (id: string) => {
@@ -74,6 +88,7 @@ export const App: React.FC = () => {
       ...prev,
       [id]: markNextRoundComplete(prev[id]),
     }));
+    addStudyMinutes(2);
   };
 
   const handleToggleStar = (id: string) => {
@@ -84,6 +99,11 @@ export const App: React.FC = () => {
         [id]: { ...base, starred: !base.starred },
       };
     });
+  };
+
+  const handleSaveProfile = (next: UserProfile) => {
+    setProfile(next);
+    storage.saveProfile(next);
   };
 
   const handleAddCustom = (item: ExpressionItem) => {
@@ -97,6 +117,13 @@ export const App: React.FC = () => {
   };
 
   const playlist = useMemo(() => {
+    if (playlistMode === 'today-auto') {
+      return buildTodayAutoCourse(
+        allExpressions,
+        progress,
+        audioManifest?.availableDays ?? []
+      );
+    }
     if (playlistMode === 'hd-only') {
       const set = new Set(audioManifest?.availableDays ?? []);
       return allExpressions.filter((it) => it.source === 'core' && set.has(it.day));
@@ -136,6 +163,10 @@ export const App: React.FC = () => {
             onChangeMode={setPlaylistMode}
             onChangeChapter={setSelectedChapter}
             progress={progress}
+            profile={profile}
+            streak={streak}
+            totalCompleted={totalCompleted}
+            totalCount={allExpressions.length}
             audioManifest={audioManifest}
             onToggleStar={handleToggleStar}
             onAutoCompleteRound={handleAutoCompleteRound}
@@ -143,6 +174,14 @@ export const App: React.FC = () => {
               setStudyFocusId(id);
               setTab('study');
             }}
+          />
+        )}
+
+        {tab === 'tutor' && (
+          <VideoTutorView
+            expressions={allExpressions}
+            profile={profile}
+            onRecordMinutes={addStudyMinutes}
           />
         )}
 
@@ -162,7 +201,9 @@ export const App: React.FC = () => {
           <ProgressView
             expressions={allExpressions}
             progress={progress}
+            profile={profile}
             audioManifest={audioManifest}
+            onSaveProfile={handleSaveProfile}
             onJumpToStudy={(id) => {
               setStudyFocusId(id);
               setTab('study');
@@ -175,27 +216,22 @@ export const App: React.FC = () => {
         )}
       </main>
 
-      <nav className="bottom-nav" aria-label="메인 탭">
-        <button
-          className={tab === 'drive' ? 'active' : ''}
-          onClick={() => setTab('drive')}
-        >
-          <Car size={22} />
-          <span>운전 재생</span>
+      <nav className="bottom-nav four-tabs" aria-label="메인 탭">
+        <button className={tab === 'drive' ? 'active' : ''} onClick={() => setTab('drive')}>
+          <Car size={21} />
+          <span>운전 홈</span>
         </button>
-        <button
-          className={tab === 'study' ? 'active' : ''}
-          onClick={() => setTab('study')}
-        >
-          <BookOpen size={22} />
-          <span>카드 학습</span>
+        <button className={tab === 'tutor' ? 'active' : ''} onClick={() => setTab('tutor')}>
+          <Video size={21} />
+          <span>강사 대화</span>
         </button>
-        <button
-          className={tab === 'progress' ? 'active' : ''}
-          onClick={() => setTab('progress')}
-        >
-          <BarChart3 size={22} />
-          <span>진도·저장</span>
+        <button className={tab === 'study' ? 'active' : ''} onClick={() => setTab('study')}>
+          <BookOpen size={21} />
+          <span>표현장</span>
+        </button>
+        <button className={tab === 'progress' ? 'active' : ''} onClick={() => setTab('progress')}>
+          <BarChart3 size={21} />
+          <span>진도·설정</span>
         </button>
       </nav>
 

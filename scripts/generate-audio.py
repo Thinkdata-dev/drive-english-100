@@ -247,6 +247,8 @@ async def main() -> None:
     parser.add_argument("--all", action="store_true", help="100개 전체 생성")
     parser.add_argument("--pause", type=float, default=4.0, help="영작 침묵 시간(초, 기본 4.0)")
     parser.add_argument("--slow-rate", type=str, default="-8%", help="1회차 영어 속도 (기본 -8%)")
+    parser.add_argument("--concurrency", type=int, default=4, help="동시 생성 워커 수 (기본 4)")
+    parser.add_argument("--skip-existing", action="store_true", help="이미 생성된 MP3는 건너뛰기")
     args = parser.parse_args()
 
     items = json.loads(DATA_PATH.read_text(encoding="utf-8"))
@@ -260,11 +262,30 @@ async def main() -> None:
     else:
         targets = [x for x in items if 1 <= x["day"] <= 6]
 
-    print(f"🎙️ 총 {len(targets)}개 트랙 생성 시작 (침묵 {args.pause}초)...")
-    for item in targets:
-        out = await generate_day_mp3(item, args.pause, args.slow_rate)
-        size_kb = out.stat().st_size / 1024
-        print(f"  ✓ Day {item['day']:03d} ({item['pattern']}) -> {out.name} ({size_kb:.0f} KB)")
+    if args.skip_existing:
+        targets = [
+            x for x in targets
+            if not (AUDIO_DIR / f"day-{x['day']:03d}.mp3").exists()
+        ]
+
+    print(f"🎙️ 총 {len(targets)}개 트랙 생성 시작 (침묵 {args.pause}초, 동시성 {args.concurrency})...")
+    sem = asyncio.Semaphore(max(1, args.concurrency))
+
+    async def worker(item: dict) -> None:
+        async with sem:
+            for attempt in range(1, 4):
+                try:
+                    out = await generate_day_mp3(item, args.pause, args.slow_rate)
+                    size_kb = out.stat().st_size / 1024
+                    print(f"  ✓ Day {item['day']:03d} ({item['pattern']}) -> {out.name} ({size_kb:.0f} KB)", flush=True)
+                    return
+                except Exception as exc:
+                    if attempt == 3:
+                        raise
+                    print(f"  ⚠️ Day {item['day']:03d} 재시도 ({attempt}/3): {exc}", flush=True)
+                    await asyncio.sleep(2 * attempt)
+
+    await asyncio.gather(*(worker(it) for it in targets))
 
     write_manifest(args.pause)
     print(f"✅ 완료! manifest 갱신: {MANIFEST_PATH}")

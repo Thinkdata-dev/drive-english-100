@@ -1,5 +1,5 @@
-const APP_CACHE = 'drive-english-100-app-v1';
-const AUDIO_CACHE = 'drive-english-100-audio-v1';
+const APP_CACHE = 'drive-english-100-app-v2';
+const AUDIO_CACHE = 'drive-english-100-audio-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

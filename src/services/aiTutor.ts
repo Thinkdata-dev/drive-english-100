@@ -1,14 +1,18 @@
-import type { ExpressionItem } from '../types/expression';
+import {
+  INTEREST_THEMES,
+  TUTOR_PERSONAS,
+  type ExpressionItem,
+  type InterestTheme,
+  type TutorPersona,
+  type UserProfile,
+} from '../types/expression';
 
-/**
- * MVP 2단계 확장 슬롯: 실시간 AI 음성 교정 (Gemini Live / OpenAI Realtime)
- * MVP 1단계에서는 ChatGPT 음성 모드 / Gemini Live에 바로 붙여넣을 수 있는
- * '원클릭 운전 과외 프롬프트'를 생성해 제공합니다.
- */
-export interface AiTutorConfig {
-  provider: 'gemini-live' | 'openai-realtime';
-  mode: 'drill' | 'speed-review' | 'free-talk';
-  apiKey?: string;
+export interface TutorMessage {
+  id: string;
+  isUser: boolean;
+  enText: string;
+  koSubtitle: string;
+  correction?: string;
 }
 
 export function buildDrivingPrompt(
@@ -58,4 +62,95 @@ ${listText}`;
 
 [오늘의 표현 리스트]
 ${listText}`;
+}
+
+/**
+ * 🎥 강사님과 대화하기 응답 생성
+ * - 설정에 Gemini API 키가 있으면 실시간 AI 응답 + 교정 피드백
+ * - 키가 없어도 내장 롤플레이 코치가 즉시 반응·패턴 체크 제공
+ */
+export async function generateTutorReply(params: {
+  userSpeech: string;
+  targetExpression: ExpressionItem;
+  persona: TutorPersona;
+  theme: InterestTheme;
+  profile: UserProfile;
+}): Promise<TutorMessage> {
+  const { userSpeech, targetExpression, persona, theme, profile } = params;
+  const personaMeta = TUTOR_PERSONAS.find((p) => p.id === persona) ?? TUTOR_PERSONAS[0];
+  const themeMeta = INTEREST_THEMES.find((t) => t.id === theme) ?? INTEREST_THEMES[0];
+
+  const apiKey = profile.geminiApiKey.trim();
+  if (apiKey) {
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+      const prompt = `You are ${personaMeta.id}, a ${personaMeta.role}.
+The learner (${profile.nickname}) is practicing the English pattern: "${targetExpression.pattern}" (${targetExpression.meaning}).
+Theme context: ${themeMeta.promptHint}.
+Learner just said: "${userSpeech}"
+
+Respond strictly as JSON with 3 fields:
+{"en":"short friendly reply in 1-2 natural English sentences that continues the roleplay","ko":"natural Korean translation of your reply","correction":"brief Korean coaching feedback on grammar/nuance, or empty string if great"}`;
+
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: 'application/json' },
+        }),
+      });
+      if (res.ok) {
+        const data = (await res.json()) as {
+          candidates?: { content?: { parts?: { text?: string }[] } }[];
+        };
+        const rawText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (rawText) {
+          const parsed = JSON.parse(rawText) as {
+            en?: string;
+            ko?: string;
+            correction?: string;
+          };
+          return {
+            id: `tutor-${Date.now()}`,
+            isUser: false,
+            enText: parsed.en || 'Great job! Can you try one more sentence?',
+            koSubtitle: parsed.ko || '잘했어요! 한 문장 더 말해 볼까요?',
+            correction: parsed.correction || undefined,
+          };
+        }
+      }
+    } catch {
+      // fall through to offline coach
+    }
+  }
+
+  // 오프라인 내장 롤플레이 코치 (API 키 없이도 즉시 대화 가능)
+  const coreWord = targetExpression.pattern
+    .toLowerCase()
+    .replace(/~|\.\.\.|p\.p\.|-ed|-er|-ing/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .find((w) => w.length >= 3);
+
+  const usedPattern = coreWord ? userSpeech.toLowerCase().includes(coreWord) : false;
+  const sample = targetExpression.examples[0]?.en ?? targetExpression.pattern;
+
+  if (usedPattern) {
+    return {
+      id: `tutor-${Date.now()}`,
+      isUser: false,
+      enText: `Awesome, ${profile.nickname}! You used "${targetExpression.pattern}" so naturally. How would you say it in another ${themeMeta.label} situation?`,
+      koSubtitle: `좋아요 ${profile.nickname}님! "${targetExpression.pattern}"을 아주 자연스럽게 썼어요. 다른 ${themeMeta.label} 상황으로도 한 문장 더 말해볼까요?`,
+      correction: '✅ 핵심 패턴 사용 성공!',
+    };
+  }
+
+  return {
+    id: `tutor-${Date.now()}`,
+    isUser: false,
+    enText: `I totally get what you mean! Let's try using today's pattern like: "${sample}". Want to try saying that?`,
+    koSubtitle: `무슨 뜻인지 잘 알겠어요! 오늘 패턴을 써서 "${sample}"처럼 말해볼까요? 한 번 따라 말해 보세요!`,
+    correction: `💡 추천 표현: ${sample}`,
+  };
 }

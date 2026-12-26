@@ -12,12 +12,16 @@ import {
   Copy,
   Check,
   Car,
+  Flame,
 } from 'lucide-react';
-import type {
-  AudioManifest,
-  ExpressionItem,
-  PlaylistMode,
-  ProgressMap,
+import {
+  INTEREST_THEMES,
+  type AudioManifest,
+  type ExpressionItem,
+  type PlaylistMode,
+  type ProgressMap,
+  type StreakState,
+  type UserProfile,
 } from '../types/expression';
 import { CHAPTERS } from '../data/expressions';
 import {
@@ -37,6 +41,10 @@ interface DrivePlayerProps {
   onChangeMode: (mode: PlaylistMode) => void;
   onChangeChapter: (ch: number) => void;
   progress: ProgressMap;
+  profile: UserProfile;
+  streak: StreakState;
+  totalCompleted: number;
+  totalCount: number;
   audioManifest: AudioManifest | null;
   onToggleStar: (id: string) => void;
   onAutoCompleteRound: (id: string) => void;
@@ -54,6 +62,13 @@ function formatTime(sec: number): string {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
+function getGreeting(nickname: string): string {
+  const hour = new Date().getHours();
+  if (hour < 11) return `좋은 아침이에요, ${nickname}님 ☀️`;
+  if (hour < 17) return `오후 드라이브도 화이팅, ${nickname}님 🚗`;
+  return `퇴근길 마무리해요, ${nickname}님 🌙`;
+}
+
 export const DrivePlayer: React.FC<DrivePlayerProps> = ({
   playlist,
   playlistMode,
@@ -61,6 +76,10 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
   onChangeMode,
   onChangeChapter,
   progress,
+  profile,
+  streak,
+  totalCompleted,
+  totalCount,
   audioManifest,
   onToggleStar,
   onAutoCompleteRound,
@@ -86,7 +105,8 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
       ? resolveAssetUrl(audioManifest.files[String(currentItem.day)])
       : null;
 
-  // 플레이리스트 바뀌면 인덱스 리셋
+  const themeLabel = INTEREST_THEMES.find((t) => t.id === profile.theme)?.label ?? '일상 회화';
+
   useEffect(() => {
     setCurrentIdx(0);
     setCurrentTime(0);
@@ -103,7 +123,6 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
     setIsPlaying(false);
   }, []);
 
-  // MP3 미생성 트랙용 브라우저 TTS 드릴 폴백
   const playTtsFallback = useCallback(
     async (item: ExpressionItem, onFinished: () => void) => {
       ttsAbortRef.current = { aborted: false };
@@ -247,7 +266,6 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
     updateMediaPosition(audio);
   }, []);
 
-  // CarPlay / 잠금화면 핸들 리모컨 바인딩
   useEffect(() => {
     bindMediaSessionHandlers({
       onPlay: () => {
@@ -309,6 +327,7 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
 
   const itemProgress = currentItem ? progress[currentItem.id] : undefined;
   const doneRounds = completedRoundsCount(itemProgress);
+  const goalPct = Math.min(100, Math.round((streak.todayMinutes / Math.max(1, profile.dailyGoalMinutes)) * 100));
 
   return (
     <div className="drive-layout">
@@ -328,16 +347,34 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
         onEnded={handleAudioEnded}
       />
 
+      {/* 개인화 감성 대시보드 배너 */}
+      <div className="greeting-card">
+        <div className="greeting-top">
+          <div>
+            <div className="greeting-title">{getGreeting(profile.nickname)}</div>
+            <div className="muted-sm">
+              {themeLabel} 맞춤 · 오늘 {streak.todayMinutes}/{profile.dailyGoalMinutes}분 · 100일 중 {totalCompleted}/{totalCount}
+            </div>
+          </div>
+          <span className="streak-pill">
+            <Flame size={14} /> {streak.streakDays}일
+          </span>
+        </div>
+        <div className="goal-bar">
+          <div className="goal-bar-fill" style={{ width: `${goalPct}%` }} />
+        </div>
+      </div>
+
       {/* 플레이리스트 모드 선택 */}
       <div className="mode-chips" role="group" aria-label="플레이리스트 선택">
         <button
-          className={`chip ${playlistMode === 'hd-only' ? 'active' : ''}`}
+          className={`chip ${playlistMode === 'today-auto' ? 'active' : ''}`}
           onClick={() => {
             stopAll();
-            onChangeMode('hd-only');
+            onChangeMode('today-auto');
           }}
         >
-          🎧 HD MP3 ({audioManifest?.availableDays.length ?? 0})
+          🚗 오늘 자동 코스
         </button>
         <button
           className={`chip ${playlistMode === 'chapter' ? 'active' : ''}`}
@@ -401,7 +438,7 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
           <Car size={36} />
           <p>선택한 조건에 해당하는 표현이 아직 없습니다.</p>
           <p className="muted-sm">
-            학습 탭에서 ⭐ 복습 표시를 누르거나 다른 플레이리스트를 선택해 주세요.
+            학습 탭에서 ⭐ 복습 표시를 누르거나 ‘오늘 자동 코스’를 선택해 주세요.
           </p>
         </div>
       ) : (
@@ -440,7 +477,6 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
 
           {ttsStatus && <div className="tts-banner">{ttsStatus}</div>}
 
-          {/* 시크바 (MP3 모드일 때) */}
           <div className="seek-area">
             <input
               type="range"
@@ -462,7 +498,6 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
             </div>
           </div>
 
-          {/* 운전용 대형 원터치 컨트롤 */}
           <div className="transport-row">
             <button className="ctrl-btn" onClick={() => handleSeek(-10)} aria-label="10초 뒤로" disabled={!mp3Url}>
               <RotateCcw size={22} />
@@ -487,7 +522,6 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
             </button>
           </div>
 
-          {/* 보조 컨트롤 */}
           <div className="sub-controls">
             <button
               className="sub-btn"
@@ -515,12 +549,12 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
         </div>
       )}
 
-      {/* 2단계 연동 브릿지: 오늘의 리스트 AI 운전 과외 프롬프트 복사 */}
+      {/* AI 음성 과외 바로 복사 */}
       <div className="bridge-card">
         <div>
-          <strong>🤖 AI 음성 과외 바로 연결 (2단계 프리뷰)</strong>
+          <strong>🤖 ChatGPT · Gemini Live 운전 과외</strong>
           <p className="muted-sm">
-            현재 플레이리스트로 ChatGPT·Gemini Live 운전 과외 프롬프트를 복사합니다.
+            현재 코스로 핸즈프리 음성 과외 프롬프트를 복사합니다.
           </p>
         </div>
         <button className="copy-prompt-btn" onClick={handleCopyPrompt} disabled={playlist.length === 0}>
@@ -529,11 +563,13 @@ export const DrivePlayer: React.FC<DrivePlayerProps> = ({
         </button>
       </div>
 
-      {/* 현재 큐 미리보기 */}
+      {/* 현재 코스 큐 */}
       <div className="queue-section">
         <div className="queue-header">
-          <span>재생 목록 ({playlist.length}개)</span>
-          <span className="muted-sm">CarPlay · 핸들 버튼 자동 연동</span>
+          <span>
+            {playlistMode === 'today-auto' ? '🚗 오늘 자동 편성 코스' : '재생 목록'} ({playlist.length}개)
+          </span>
+          <span className="muted-sm">CarPlay · 핸들 버튼 연동</span>
         </div>
         <div className="queue-list">
           {playlist.map((item, idx) => {
