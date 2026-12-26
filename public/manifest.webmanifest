@@ -1,0 +1,28 @@
+{
+  "name": "Drive English 100 — 운전 중 영어 회화",
+  "short_name": "DriveEng100",
+  "description": "아이폰 CarPlay·블루투스 핸즈프리 운전 중 영어 기초표현 100 훈련 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1320",
+  "theme_color": "#0d1320",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

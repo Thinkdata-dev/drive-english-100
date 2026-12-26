@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-26T05:33:03.746785+00:00",
+  "pauseSeconds": 4.0,
+  "availableDays": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "files": {
+    "1": "/audio/day-001.mp3",
+    "2": "/audio/day-002.mp3",
+    "3": "/audio/day-003.mp3",
+    "4": "/audio/day-004.mp3",
+    "5": "/audio/day-005.mp3",
+    "6": "/audio/day-006.mp3"
+  }
+}

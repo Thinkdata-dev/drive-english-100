@@ -1,0 +1,4802 @@
+[
+  {
+    "day": 1,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "just -ed",
+    "meaning": "방금 ~했어",
+    "nuance": "미국식 일상 회화에서는 현재완료(have just p.p.)보다 단순 과거(just + 과거동사)를 훨씬 자주 씁니다. '방금 막 끝낸 일'을 가볍게 전할 때 씁니다.",
+    "examples": [
+      {
+        "en": "I just got home.",
+        "ko": "나 방금 집에 도착했어."
+      },
+      {
+        "en": "She just sent me the final file.",
+        "ko": "그녀가 방금 최종 파일을 보내줬어."
+      },
+      {
+        "en": "We just finished the morning meeting.",
+        "ko": "우리 방금 오전 회의 끝냈어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hey, did you eat lunch yet?",
+        "ko": "야, 점심 먹었어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I just grabbed a sandwich downstairs.",
+        "ko": "응, 방금 아래층에서 샌드위치 하나 사 먹었어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "나 방금 일어났어.",
+        "en": "I just woke up."
+      },
+      {
+        "ko": "방금 차에 탔어.",
+        "en": "I just got in the car."
+      },
+      {
+        "ko": "그가 방금 사무실을 나갔어.",
+        "en": "He just left the office."
+      }
+    ]
+  },
+  {
+    "day": 2,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "almost",
+    "meaning": "거의, ~할 뻔했어",
+    "nuance": "'almost + 과거동사'는 실제로 일어나지는 않았지만 아슬아슬하게 '~할 뻔했다'는 뜻으로 회화에서 엄청 자주 쓰입니다.",
+    "examples": [
+      {
+        "en": "I almost missed my exit.",
+        "ko": "나갈 출구를 놓칠 뻔했어."
+      },
+      {
+        "en": "I'm almost done with this report.",
+        "ko": "이 보고서 거의 다 끝났어."
+      },
+      {
+        "en": "She almost dropped her phone on the stairs.",
+        "ko": "그녀가 계단에서 폰을 떨어뜨릴 뻔했어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Whoa, are you okay?",
+        "ko": "어이쿠, 괜찮아?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I almost slipped on the wet floor.",
+        "ko": "응, 젖은 바닥에서 미끄러질 뻔했어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "지갑을 두고 올 뻔했어.",
+        "en": "I almost left my wallet behind."
+      },
+      {
+        "ko": "우리 거의 다 왔어.",
+        "en": "We're almost there."
+      },
+      {
+        "ko": "오늘 회의에 늦을 뻔했어.",
+        "en": "I almost arrived late for the meeting today."
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "not (even) ~ yet",
+    "meaning": "아직 ~(도) 안 됐어",
+    "nuance": "even을 넣으면 '아직 ~조차도 안 했다'는 강조가 살아납니다. yet은 항상 문장 맨 끝에 붙입니다.",
+    "examples": [
+      {
+        "en": "I haven't checked my email yet.",
+        "ko": "아직 이메일 확인을 못 했어."
+      },
+      {
+        "en": "I haven't even started packing yet.",
+        "ko": "아직 짐 싸기 시작도 못 했어."
+      },
+      {
+        "en": "It's not even noon yet, and I'm starving.",
+        "ko": "아직 정오도 안 됐는데 배고파 죽겠어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you watch the new episode?",
+        "ko": "새 에피소드 봤어?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, I haven't even had time to turn on the TV yet.",
+        "ko": "아니, 아직 TV 켤 시간조차 없었어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "아직 점심도 못 먹었어.",
+        "en": "I haven't even had lunch yet."
+      },
+      {
+        "ko": "그 사람은 아직 답장도 안 했어.",
+        "en": "He hasn't even replied yet."
+      },
+      {
+        "ko": "아직 준비가 안 됐어.",
+        "en": "I'm not ready yet."
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "barely",
+    "meaning": "겨우 ~했어",
+    "nuance": "부정의 뉘앙스가 들어있어 not과 함께 쓰지 않습니다. '간신히 해냈다' 또는 '거의 ~하지 못했다' 두 가지로 쓰입니다.",
+    "examples": [
+      {
+        "en": "I barely slept last night.",
+        "ko": "어젯밤에 거의 못 잤어."
+      },
+      {
+        "en": "We barely made it before the store closed.",
+        "ko": "가게 문 닫기 전에 겨우 맞춰 왔어."
+      },
+      {
+        "en": "I can barely hear you on this line.",
+        "ko": "통화 소리가 거의 안 들려."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you catch the 8 o'clock train?",
+        "ko": "8시 기차 탔어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, I barely made it onto the platform in time.",
+        "ko": "응, 제시간에 승강장에 겨우 도착해서 탔어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "겨우 마감에 맞췄어.",
+        "en": "I barely made the deadline."
+      },
+      {
+        "ko": "오늘 아침을 거의 못 먹었어.",
+        "en": "I barely ate breakfast today."
+      },
+      {
+        "ko": "안개가 껴서 앞이 거의 안 보여.",
+        "en": "I can barely see ahead because of the fog."
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "by accident",
+    "meaning": "실수로",
+    "nuance": "accidentally와 같은 뜻이지만 구어체에서는 문장 끝에 'by accident'를 붙이는 리듬이 아주 자연스럽습니다. 반대말은 on purpose(일부러).",
+    "examples": [
+      {
+        "en": "I deleted the draft by accident.",
+        "ko": "초안을 실수로 지워버렸어."
+      },
+      {
+        "en": "I pressed the wrong button by accident.",
+        "ko": "실수로 잘못된 버튼을 눌렀어."
+      },
+      {
+        "en": "We bumped into each other at the mall by accident.",
+        "ko": "쇼핑몰에서 우연히 마주쳤어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why did you hang up earlier?",
+        "ko": "아까 전화 왜 끊었어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry! I hit the end button by accident.",
+        "ko": "미안! 실수로 종료 버튼을 눌렀어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "실수로 커피를 쏟았어.",
+        "en": "I spilled my coffee by accident."
+      },
+      {
+        "ko": "실수로 그 메시지를 전체 채팅방에 보냈어.",
+        "en": "I sent that message to the group chat by accident."
+      },
+      {
+        "ko": "실수로 다른 사람 우산을 가져왔어.",
+        "en": "I took someone else's umbrella by accident."
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "chapter": 1,
+    "chapterTitle": "일어난 일에 대해 자세히 말하기",
+    "pattern": "I forgot to ~",
+    "meaning": "~하는 거 깜빡했네",
+    "nuance": "'앞으로 해야 할 일을 잊어버렸다'는 뜻입니다. forgot + -ing(과거에 했던 사실을 까먹음)와 구분해서 to 동사원형을 써야 합니다.",
+    "examples": [
+      {
+        "en": "I forgot to charge my phone last night.",
+        "ko": "어젯밤에 폰 충전하는 걸 깜빡했어."
+      },
+      {
+        "en": "Oh, I forgot to attach the PDF.",
+        "ko": "아, PDF 파일 첨부하는 걸 깜빡했네."
+      },
+      {
+        "en": "I completely forgot to lock the back door.",
+        "ko": "뒷문 잠그는 걸 완전히 깜빡했어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you have the parking ticket?",
+        "ko": "주차권 챙겼어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Oops, I forgot to get it validated at the cafe.",
+        "ko": "앗, 카페에서 주차 등록하는 걸 깜빡했네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "우산 챙기는 걸 깜빡했어.",
+        "en": "I forgot to bring my umbrella."
+      },
+      {
+        "ko": "그한테 다시 전화하는 걸 깜빡했네.",
+        "en": "I forgot to call him back."
+      },
+      {
+        "ko": "불 끄는 걸 깜빡하고 나왔어.",
+        "en": "I forgot to turn off the lights."
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "No wonder ~",
+    "meaning": "어쩐지 ~하더라",
+    "nuance": "이유를 뒤늦게 알고 '아, 그래서 그랬구나!' 할 때 씁니다. No wonder 뒤에 바로 주어+동사 문장을 자연스럽게 붙이면 됩니다.",
+    "examples": [
+      {
+        "en": "No wonder it's so cold in here.",
+        "ko": "어쩐지 여기 엄청 춥더라."
+      },
+      {
+        "en": "No wonder the traffic was backed up today.",
+        "ko": "어쩐지 오늘 차가 엄청 막히더라."
+      },
+      {
+        "en": "No wonder she looked so tired this morning.",
+        "ko": "어쩐지 오늘 아침에 엄청 피곤해 보이더라."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "The restaurant was featured on TV last night.",
+        "ko": "그 식당 어젯밤에 TV에 나왔대."
+      },
+      {
+        "speaker": "B",
+        "en": "No wonder the line is so long today.",
+        "ko": "어쩐지 오늘 줄이 엄청 길더라."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "어쩐지 커피 맛이 다르더라.",
+        "en": "No wonder the coffee tastes different."
+      },
+      {
+        "ko": "어쩐지 아무도 답장이 없더라.",
+        "en": "No wonder nobody is replying."
+      },
+      {
+        "ko": "어쩐지 네가 오늘 기분이 좋아 보이더라.",
+        "en": "No wonder you look so happy today."
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "It's a good thing ~",
+    "meaning": "~하길 잘했네",
+    "nuance": "안 그랬으면 큰일 날 뻔했다는 안도감이 담겨 있습니다. 구어에서는 앞의 It's를 빼고 'Good thing ~'이라고도 자주 말합니다.",
+    "examples": [
+      {
+        "en": "It's a good thing we left early.",
+        "ko": "우리 일찍 출발하길 잘했네."
+      },
+      {
+        "en": "It's a good thing I brought a jacket.",
+        "ko": "겉옷 챙겨 오길 잘했네."
+      },
+      {
+        "en": "It's a good thing you backed up the data.",
+        "ko": "네가 데이터 백업해 두길 잘했네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Look outside, it's pouring now!",
+        "ko": "밖 좀 봐, 지금 비가 쏟아져!"
+      },
+      {
+        "speaker": "B",
+        "en": "It's a good thing we decided to drive today.",
+        "ko": "오늘 차 끌고 나오길 잘했네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "미리 예약하길 잘했네.",
+        "en": "It's a good thing we booked in advance."
+      },
+      {
+        "ko": "아침에 기름 넣어두길 잘했네.",
+        "en": "It's a good thing I filled up the tank this morning."
+      },
+      {
+        "ko": "한 번 더 확인하길 잘했네.",
+        "en": "It's a good thing I double-checked."
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "It's about time ~",
+    "meaning": "~할 때도 됐지",
+    "nuance": "이미 했어야 했는데 이제야 할 때가 됐다는 약간의 조바심이나 당연함을 나타냅니다. 주어+과거동사(가정법)를 쓰면 아주 자연스럽습니다.",
+    "examples": [
+      {
+        "en": "It's about time we took a break.",
+        "ko": "우리 슬슬 좀 쉴 때도 됐지."
+      },
+      {
+        "en": "It's about time he got promoted.",
+        "ko": "그 사람 승진할 때도 됐지."
+      },
+      {
+        "en": "It's about time for us to head out.",
+        "ko": "우리 이제 출발할 때가 됐어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "They finally fixed the elevator in our building.",
+        "ko": "우리 건물 엘리베이터 드디어 고쳤대."
+      },
+      {
+        "speaker": "B",
+        "en": "It's about time! It was broken for two weeks.",
+        "ko": "고칠 때도 됐지! 2주나 고장 나 있었잖아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "나도 새 노트북 살 때가 됐어.",
+        "en": "It's about time I got a new laptop."
+      },
+      {
+        "ko": "이제 저녁 먹을 때도 됐지.",
+        "en": "It's about time we had dinner."
+      },
+      {
+        "ko": "겨울 코트 꺼낼 때가 됐네.",
+        "en": "It's about time to take out the winter coats."
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "I have/had a feeling ~",
+    "meaning": "왠지 ~일 것 같아/같더라",
+    "nuance": "확실한 근거는 없지만 직감이나 촉이 올 때 씁니다. 이미 벌어진 일에 대해 '왠지 그럴 것 같더라니' 할 때는 과거형 'I had a feeling ~'을 씁니다.",
+    "examples": [
+      {
+        "en": "I have a feeling it's going to rain soon.",
+        "ko": "왠지 곧 비가 올 것 같아."
+      },
+      {
+        "en": "I had a feeling you were going to say that.",
+        "ko": "네가 왠지 그렇게 말할 것 같더라."
+      },
+      {
+        "en": "I have a good feeling about this project.",
+        "ko": "이번 프로젝트 왠지 느낌이 좋아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Guess what? The client approved our proposal!",
+        "ko": "있잖아, 고객사가 우리 제안서 승인했대!"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! I had a feeling they would love it.",
+        "ko": "아싸! 왠지 마음에 들어 할 것 같더라."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "왠지 오늘 회의 길어질 것 같아.",
+        "en": "I have a feeling today's meeting is going to run long."
+      },
+      {
+        "ko": "왠지 길이 막힐 것 같더라니.",
+        "en": "I had a feeling traffic would be bad."
+      },
+      {
+        "ko": "왠지 거기 사람 많을 것 같아.",
+        "en": "I have a feeling it's going to be crowded there."
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "It's probably just ~",
+    "meaning": "아마 그냥 ~일 거야",
+    "nuance": "상대나 나 자신을 안심시키거나 별일 아닌 것처럼 가볍게 추정할 때 씁니다.",
+    "examples": [
+      {
+        "en": "It's probably just a temporary glitch.",
+        "ko": "아마 그냥 일시적인 오류일 거야."
+      },
+      {
+        "en": "It's probably just allergies, not a cold.",
+        "ko": "감기가 아니라 아마 그냥 알레르기일 거야."
+      },
+      {
+        "en": "It's probably just a minor delay.",
+        "ko": "아마 그냥 잠깐 지연되는 걸 거야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why hasn't he answered his phone?",
+        "ko": "왜 전화를 안 받지?"
+      },
+      {
+        "speaker": "B",
+        "en": "Don't worry. He's probably just in a meeting.",
+        "ko": "걱정 마. 아마 그냥 회의 중일 거야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "아마 그냥 오해일 거야.",
+        "en": "It's probably just a misunderstanding."
+      },
+      {
+        "ko": "아마 그냥 바람 소리일 거야.",
+        "en": "It's probably just the wind."
+      },
+      {
+        "ko": "아마 그냥 네트워크 문제일 거야.",
+        "en": "It's probably just a network issue."
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "must have p.p.",
+    "meaning": "~했나 보네",
+    "nuance": "현재 눈앞에 보이는 증거를 보고 과거 일을 강하게 추측할 때 씁니다. 발음할 때는 'must've(머스터브)'로 부드럽게 연결됩니다.",
+    "examples": [
+      {
+        "en": "It must have rained overnight.",
+        "ko": "밤새 비가 왔나 보네."
+      },
+      {
+        "en": "You must have been exhausted after that trip.",
+        "ko": "그 출장 다녀와서 엄청 피곤했겠네."
+      },
+      {
+        "en": "I must have left my keys at the office.",
+        "ko": "사무실에 열쇠를 두고 왔나 봐."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "The parking lot is completely empty.",
+        "ko": "주차장이 텅 비어 있네."
+      },
+      {
+        "speaker": "B",
+        "en": "Everyone must have left early for the holiday.",
+        "ko": "연휴라 다들 일찍 퇴근했나 보네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그가 이메일을 못 봤나 보네.",
+        "en": "He must have missed the email."
+      },
+      {
+        "ko": "어제 엄청 바빴나 보네.",
+        "en": "You must have been really busy yesterday."
+      },
+      {
+        "ko": "내가 주소를 잘못 적었나 봐.",
+        "en": "I must have written down the wrong address."
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "chapter": 2,
+    "chapterTitle": "깨달음, 직감, 추정, 확신",
+    "pattern": "I bet ~",
+    "meaning": "분명 ~이다",
+    "nuance": "원래 '내기를 걸다'라는 뜻에서 나와, 아주 높은 확신으로 '~일 거라고 장담해 / 분명 ~할 거야'라고 말할 때 씁니다.",
+    "examples": [
+      {
+        "en": "I bet he's still sleeping.",
+        "ko": "분명 아직 자고 있을 거야."
+      },
+      {
+        "en": "I bet that restaurant is packed right now.",
+        "ko": "그 식당 지금 분명 사람 미어터질 거야."
+      },
+      {
+        "en": "I bet you're glad the week is finally over.",
+        "ko": "이번 주 드디어 끝나서 분명 홀가분하겠네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I'm thinking about taking the highway.",
+        "ko": "고속도로 탈까 생각 중이야."
+      },
+      {
+        "speaker": "B",
+        "en": "I bet it's jammed right now. Let's take local roads.",
+        "ko": "지금 분명 꽉 막혀 있을 거야. 국도로 가자."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "분명 비싸겠지.",
+        "en": "I bet it's expensive."
+      },
+      {
+        "ko": "그녀는 분명 그 제안을 수락할 거야.",
+        "en": "I bet she'll accept the offer."
+      },
+      {
+        "ko": "분명 네가 이길 거야.",
+        "en": "I bet you'll win."
+      }
+    ]
+  },
+  {
+    "day": 14,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "It looks familiar",
+    "meaning": "낯익은데",
+    "nuance": "눈으로 볼 때는 looks, 소리로 들릴 때는 sounds를 써서 'That sounds familiar(어디서 들어본 것 같은데)'로 확장할 수 있습니다.",
+    "examples": [
+      {
+        "en": "That cafe looks familiar.",
+        "ko": "저 카페 낯익은데."
+      },
+      {
+        "en": "His face looks really familiar to me.",
+        "ko": "그 사람 얼굴이 엄청 낯익어."
+      },
+      {
+        "en": "This street looks familiar. Have we been here before?",
+        "ko": "이 거리 낯익은데. 우리 여기 와본 적 있나?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you recognize that actor?",
+        "ko": "저 배우 누군지 알아?"
+      },
+      {
+        "speaker": "B",
+        "en": "He looks super familiar, but I can't remember his name.",
+        "ko": "엄청 낯익은데 이름이 기억이 안 나."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 로고 낯익은데.",
+        "en": "This logo looks familiar."
+      },
+      {
+        "ko": "그 노래 어디서 들어본 것 같아.",
+        "en": "That song sounds familiar."
+      },
+      {
+        "ko": "저 건물 낯익은데 어디였지?",
+        "en": "That building looks familiar. Where was it?"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "I think I've p.p.",
+    "meaning": "~해본 것 같아",
+    "nuance": "확실하진 않지만 과거 경험이 가물가물하게 떠오를 때 씁니다. 'I think I've heard / seen / tried / met' 조합이 핵심입니다.",
+    "examples": [
+      {
+        "en": "I think I've seen this movie before.",
+        "ko": "이 영화 전에 본 것 같아."
+      },
+      {
+        "en": "I think I've met him at a conference once.",
+        "ko": "컨퍼런스에서 그 사람 한 번 만나본 것 같아."
+      },
+      {
+        "en": "I think I've heard that podcast episode.",
+        "ko": "그 팟캐스트 에피소드 들어본 것 같아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Have you ever tried Vietnamese egg coffee?",
+        "ko": "베트남 에그 커피 마셔본 적 있어?"
+      },
+      {
+        "speaker": "B",
+        "en": "I think I've tried it once in Hanoi.",
+        "ko": "하노이에서 한 번 마셔본 것 같아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 책 읽어본 것 같아.",
+        "en": "I think I've read this book before."
+      },
+      {
+        "ko": "여기에 와본 것 같아.",
+        "en": "I think I've been here before."
+      },
+      {
+        "ko": "그 이름 들어본 것 같아.",
+        "en": "I think I've heard that name before."
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "I haven't p.p. ~ in a while",
+    "meaning": "~하는 거 오랜만이네",
+    "nuance": "'in a while'은 '한동안'이라는 뜻으로, 부정 현재완료와 만나 '꽤 오래 안 했다 = 오랜만이네'라는 자연스러운 뉘앙스가 됩니다.",
+    "examples": [
+      {
+        "en": "I haven't driven on the highway in a while.",
+        "ko": "고속도로 운전하는 거 오랜만이네."
+      },
+      {
+        "en": "I haven't worked out in a while.",
+        "ko": "운동 안 한 지 꽤 됐네."
+      },
+      {
+        "en": "We haven't caught up in a while.",
+        "ko": "우리 못 본 지 오래됐다."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Want to go bowling this weekend?",
+        "ko": "이번 주말에 볼링 치러 갈래?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure! I haven't played bowling in a while.",
+        "ko": "좋지! 볼링 치는 거 오랜만이네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "영화관 가는 거 오랜만이네.",
+        "en": "I haven't been to a movie theater in a while."
+      },
+      {
+        "ko": "직접 요리하는 거 오랜만이네.",
+        "en": "I haven't cooked in a while."
+      },
+      {
+        "ko": "그 친구랑 연락 안 한 지 꽤 됐어.",
+        "en": "I haven't talked to him in a while."
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "remind me of ~",
+    "meaning": "~가 생각나",
+    "nuance": "'[대상] reminds me of [떠오르는 것]' 구조로 씁니다. 'I think of'보다 어떤 자극(향기, 노래, 풍경) 때문에 자연스럽게 연상된다는 느낌이 강합니다.",
+    "examples": [
+      {
+        "en": "This song reminds me of college.",
+        "ko": "이 노래 들으니까 대학 시절이 생각나."
+      },
+      {
+        "en": "That smell reminds me of my grandmother's kitchen.",
+        "ko": "그 냄새 맡으니까 할머니 부엌이 생각나."
+      },
+      {
+        "en": "He really reminds me of my old manager.",
+        "ko": "그 사람 보니까 예전 팀장님이 진짜 생각나."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Isn't this autumn breeze amazing?",
+        "ko": "이 가을바람 너무 좋지 않아?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, it reminds me of our trip to Jeju.",
+        "ko": "응, 우리 제주도 여행 갔을 때가 생각나."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 카페 보니까 도쿄가 생각나.",
+        "en": "This cafe reminds me of Tokyo."
+      },
+      {
+        "ko": "이 음식 먹으니까 어린 시절이 생각나.",
+        "en": "This food reminds me of my childhood."
+      },
+      {
+        "ko": "그 영화 보니까 네가 생각났어.",
+        "en": "That movie reminded me of you."
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "It's kind of like ~",
+    "meaning": "약간 ~같은 거네",
+    "nuance": "낯선 개념이나 맛, 상황을 이미 아는 것에 비유해서 설명할 때 만능으로 씁니다. 발음은 'kinda like(카인다 라이크)'로 줄어듭니다.",
+    "examples": [
+      {
+        "en": "It's kind of like a Korean version of tapas.",
+        "ko": "약간 한국판 타파스 같은 거네."
+      },
+      {
+        "en": "This app is kind of like Notion, but simpler.",
+        "ko": "이 앱은 약간 노션 같은데 더 단순해."
+      },
+      {
+        "en": "Working remotely is kind of like running your own schedule.",
+        "ko": "재택근무는 약간 자기 스케줄을 직접 운영하는 것 같아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "What does kombucha taste like?",
+        "ko": "콤부차는 무슨 맛이야?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's kind of like fizzy iced tea with a slight tang.",
+        "ko": "약간 살짝 새콤한 탄산 아이스티 같은 맛이야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "약간 팟캐스트 같은 거네.",
+        "en": "It's kind of like a podcast."
+      },
+      {
+        "ko": "약간 보드게임 같은 느낌이야.",
+        "en": "It's kind of like a board game."
+      },
+      {
+        "ko": "그 일은 약간 퍼즐 맞추는 것 같아.",
+        "en": "That job is kind of like solving a puzzle."
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "chapter": 3,
+    "chapterTitle": "낯익은 것, 오랜만인 것, 처음 보는 것",
+    "pattern": "I have never p.p. ~ so ...",
+    "meaning": "이렇게 ...한 ~는 처음이야",
+    "nuance": "강한 감탄이나 충격을 표현합니다. 'I've never seen traffic so bad'처럼 '동사 + 명사 + so + 형용사' 어순에 익숙해지면 아주 고급스럽게 들립니다.",
+    "examples": [
+      {
+        "en": "I've never seen traffic so bad on a Tuesday.",
+        "ko": "화요일에 차가 이렇게 막히는 건 처음 봐."
+      },
+      {
+        "en": "I've never had ramen so rich and flavorful.",
+        "ko": "이렇게 진하고 맛있는 라멘은 처음 먹어봐."
+      },
+      {
+        "en": "I've never felt so relieved in my life.",
+        "ko": "살면서 이렇게 안도해 본 건 처음이야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How was the concert last night?",
+        "ko": "어젯밤 콘서트 어땠어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Incredible! I've never seen a crowd so energized.",
+        "ko": "미쳤어! 관객이 이렇게 열광적인 건 처음 봤어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이렇게 매운 음식은 처음 먹어봐.",
+        "en": "I've never eaten food so spicy."
+      },
+      {
+        "ko": "이렇게 맑은 하늘은 처음 봐.",
+        "en": "I've never seen a sky so clear."
+      },
+      {
+        "ko": "이렇게 피곤했던 적은 처음이야.",
+        "en": "I've never been so tired."
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "chapter": 4,
+    "chapterTitle": "지금쯤 어떨지, 앞으로 어떻게 되면 좋을지",
+    "pattern": "must be ~ by now",
+    "meaning": "지금쯤 ~겠네",
+    "nuance": "시간 흐름을 계산해 '지금쯤이면 틀림없이 ~한 상태일 거야'라고 추측할 때 씁니다. by now를 끝에 붙이는 게 포인트입니다.",
+    "examples": [
+      {
+        "en": "He must be at the airport by now.",
+        "ko": "그 사람 지금쯤 공항에 도착했겠네."
+      },
+      {
+        "en": "The package must be delivered by now.",
+        "ko": "택배 지금쯤 도착했겠네."
+      },
+      {
+        "en": "You must be starving by now.",
+        "ko": "너 지금쯤 엄청 배고프겠네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Should we call Mom to check if she got home?",
+        "ko": "엄마 집에 잘 들어가셨는지 전화해 볼까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, she must be home by now.",
+        "ko": "응, 지금쯤 집에 도착하셨겠네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "지금쯤 회의 끝났겠네.",
+        "en": "The meeting must be over by now."
+      },
+      {
+        "ko": "그 가게 지금쯤 문 닫았겠네.",
+        "en": "That store must be closed by now."
+      },
+      {
+        "ko": "지금쯤 다들 자고 있겠네.",
+        "en": "Everyone must be asleep by now."
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "chapter": 4,
+    "chapterTitle": "지금쯤 어떨지, 앞으로 어떻게 되면 좋을지",
+    "pattern": "I wonder ~",
+    "meaning": "~하려나?",
+    "nuance": "혼잣말로 궁금해할 때 최고로 많이 쓰는 표현입니다. 뒤에 if(인지 아닌지)나 의문사(what/where/why)를 붙여 평서문 어순(주어+동사)으로 말합니다.",
+    "examples": [
+      {
+        "en": "I wonder if it's going to snow tonight.",
+        "ko": "오늘 밤에 눈이 오려나?"
+      },
+      {
+        "en": "I wonder what happened to that project.",
+        "ko": "그 프로젝트 어떻게 됐으려나?"
+      },
+      {
+        "en": "I wonder where I put my sunglasses.",
+        "ko": "선글라스를 어디 뒀더라?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why is the street blocked off?",
+        "ko": "도로가 왜 막혀 있지?"
+      },
+      {
+        "speaker": "B",
+        "en": "I wonder if there's a parade or something.",
+        "ko": "퍼레이드 같은 거라도 하나?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그 식당 아직 열었으려나?",
+        "en": "I wonder if that restaurant is still open."
+      },
+      {
+        "ko": "지금 몇 시쯤 됐으려나?",
+        "en": "I wonder what time it is right now."
+      },
+      {
+        "ko": "왜 이렇게 차가 막히지?",
+        "en": "I wonder why traffic is so heavy."
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "chapter": 4,
+    "chapterTitle": "지금쯤 어떨지, 앞으로 어떻게 되면 좋을지",
+    "pattern": "I hope ~",
+    "meaning": "~해야 할 텐데",
+    "nuance": "실제로 일어날 가능성이 있는 현실적인 바람을 말할 때 씁니다. (비현실적 소망을 말하는 I wish와 다릅니다!)",
+    "examples": [
+      {
+        "en": "I hope we find parking easily.",
+        "ko": "주차 자리를 쉽게 찾아야 할 텐데."
+      },
+      {
+        "en": "I hope the weather clears up by tomorrow.",
+        "ko": "내일까지 날씨가 개야 할 텐데."
+      },
+      {
+        "en": "I hope everything goes smoothly today.",
+        "ko": "오늘 모든 일이 순조롭게 풀려야 할 텐데."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I have a big presentation at 3 PM.",
+        "ko": "오후 3시에 중요한 발표가 있어."
+      },
+      {
+        "speaker": "B",
+        "en": "Good luck! I hope you crush it.",
+        "ko": "화이팅! 멋지게 해내길 바라."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 일찍 퇴근할 수 있어야 할 텐데.",
+        "en": "I hope I can leave work early today."
+      },
+      {
+        "ko": "그가 괜찮아야 할 텐데.",
+        "en": "I hope he's okay."
+      },
+      {
+        "ko": "차가 덜 막혀야 할 텐데.",
+        "en": "I hope traffic isn't too bad."
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "chapter": 4,
+    "chapterTitle": "지금쯤 어떨지, 앞으로 어떻게 되면 좋을지",
+    "pattern": "Please let it be ~",
+    "meaning": "제발 ~여라",
+    "nuance": "간절히 빌거나 행운을 기대할 때 혼잣말처럼 외치는 생생한 표현입니다.",
+    "examples": [
+      {
+        "en": "Please let it be a false alarm.",
+        "ko": "제발 오작동이어라."
+      },
+      {
+        "en": "Please let it be sunny this weekend.",
+        "ko": "이번 주말 제발 맑아라."
+      },
+      {
+        "en": "Please let it be nothing serious.",
+        "ko": "제발 별일 아니어라."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "My check engine light just came on.",
+        "ko": "엔진 경고등이 방금 떴어."
+      },
+      {
+        "speaker": "B",
+        "en": "Oh no, please let it be something minor.",
+        "ko": "저런, 제발 사소한 문제여라."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "제발 빈 자리 하나만 있어라.",
+        "en": "Please let there be one open spot."
+      },
+      {
+        "ko": "제발 좋은 소식이어라.",
+        "en": "Please let it be good news."
+      },
+      {
+        "ko": "제발 내 지갑이 거기 있어라.",
+        "en": "Please let my wallet be there."
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "chapter": 4,
+    "chapterTitle": "지금쯤 어떨지, 앞으로 어떻게 되면 좋을지",
+    "pattern": "I wish ~",
+    "meaning": "~면 좋겠다",
+    "nuance": "현재 사실과 반대되거나 이루기 힘든 아쉬운 소망을 말할 때 씁니다. 뒤에 과거시제(had / could / were)가 오는 것이 핵심입니다.",
+    "examples": [
+      {
+        "en": "I wish I had more free time.",
+        "ko": "자유 시간이 좀 더 있으면 좋겠다."
+      },
+      {
+        "en": "I wish the weekend were longer.",
+        "ko": "주말이 좀 더 길면 좋겠다."
+      },
+      {
+        "en": "I wish I could speak English fluently.",
+        "ko": "영어를 유창하게 말할 수 있으면 좋겠다."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you coming to the team dinner tonight?",
+        "ko": "오늘 저녁 회식 올 수 있어?"
+      },
+      {
+        "speaker": "B",
+        "en": "I wish I could, but I have a family thing.",
+        "ko": "가고 싶은데 가족 행사가 있어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 재택근무할 수 있으면 좋겠다.",
+        "en": "I wish I could work from home today."
+      },
+      {
+        "ko": "여기가 좀 덜 시끄러우면 좋겠다.",
+        "en": "I wish it were quieter in here."
+      },
+      {
+        "ko": "내일 출근 안 해도 되면 좋겠다.",
+        "en": "I wish I didn't have to go to work tomorrow."
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "chapter": 5,
+    "chapterTitle": "걱정하고, 후회하고, 다음을 기약하고",
+    "pattern": "I'm worried ~ might",
+    "meaning": "~할까 봐 걱정이다",
+    "nuance": "불확실하지만 안 좋은 일이 벌어질 가능성을 우려할 때 might와 짝지어 쓰면 한국어 '~할까 봐 걱정돼'가 완벽하게 옮겨집니다.",
+    "examples": [
+      {
+        "en": "I'm worried we might miss the flight.",
+        "ko": "우리 비행기 놓칠까 봐 걱정이야."
+      },
+      {
+        "en": "I'm worried it might rain during the picnic.",
+        "ko": "피크닉 중에 비가 올까 봐 걱정돼."
+      },
+      {
+        "en": "I'm worried I might say the wrong thing.",
+        "ko": "내가 말실수할까 봐 걱정이야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Should we leave now?",
+        "ko": "지금 출발할까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I'm worried we might get stuck in rush hour.",
+        "ko": "응, 퇴근길 정체에 갇힐까 봐 걱정이야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "배터리가 다 닳을까 봐 걱정이야.",
+        "en": "I'm worried my battery might die."
+      },
+      {
+        "ko": "그가 화났을까 봐 걱정이야.",
+        "en": "I'm worried he might be upset."
+      },
+      {
+        "ko": "시간이 부족할까 봐 걱정돼.",
+        "en": "I'm worried we might run out of time."
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "chapter": 5,
+    "chapterTitle": "걱정하고, 후회하고, 다음을 기약하고",
+    "pattern": "What if ~?",
+    "meaning": "~하면 어떡해?",
+    "nuance": "최악의 상황이나 변수를 가정하며 걱정할 때, 또는 반대로 새로운 아이디어를 가볍게 던질 때('만약 ~하면 어떨까?') 모두 쓰입니다.",
+    "examples": [
+      {
+        "en": "What if nobody shows up?",
+        "ko": "아무도 안 오면 어떡해?"
+      },
+      {
+        "en": "What if the system crashes during the demo?",
+        "ko": "데모 중에 시스템이 멈추면 어떡해?"
+      },
+      {
+        "en": "What if we take the earlier train instead?",
+        "ko": "대신 더 이른 기차를 타면 어떨까?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Let's just go without a reservation.",
+        "ko": "그냥 예약 없이 가보자."
+      },
+      {
+        "speaker": "B",
+        "en": "What if there's an hour-long wait?",
+        "ko": "1시간씩 기다려야 하면 어떡해?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "가는 길에 차가 고장 나면 어떡해?",
+        "en": "What if the car breaks down on the way?"
+      },
+      {
+        "ko": "내가 까먹으면 어떡해?",
+        "en": "What if I forget?"
+      },
+      {
+        "ko": "그 사람이 싫어하면 어떡해?",
+        "en": "What if he doesn't like it?"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "chapter": 5,
+    "chapterTitle": "걱정하고, 후회하고, 다음을 기약하고",
+    "pattern": "wrong / right",
+    "meaning": "잘못 / 맞게",
+    "nuance": "형용사로만 알기 쉽지만 동사 뒤에서 부사처럼 'get it wrong(잘못 알다)', 'hear me wrong(잘못 듣다)', 'do it right(제대로 하다)' 형태로 엄청 자주 쓰입니다.",
+    "examples": [
+      {
+        "en": "I think I got the date wrong.",
+        "ko": "내가 날짜를 잘못 안 것 같아."
+      },
+      {
+        "en": "Let's make sure we do it right this time.",
+        "ko": "이번에는 확실히 제대로 하자."
+      },
+      {
+        "en": "Did I pronounce your name right?",
+        "ko": "내가 네 이름 맞게 발음했어?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Wait, isn't the exit on the left?",
+        "ko": "잠깐, 출구 왼쪽 아니야?"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, I read the map wrong. Good catch!",
+        "ko": "아, 내가 지도를 잘못 봤네. 잘 잡아냈다!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "내가 길을 잘못 든 것 같아.",
+        "en": "I think I took the wrong turn."
+      },
+      {
+        "ko": "내가 제대로 이해한 거 맞아?",
+        "en": "Did I understand that right?"
+      },
+      {
+        "ko": "비밀번호를 또 잘못 입력했어.",
+        "en": "I typed the password wrong again."
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "chapter": 5,
+    "chapterTitle": "걱정하고, 후회하고, 다음을 기약하고",
+    "pattern": "I should've / shouldn't have p.p.",
+    "meaning": "~할걸 / ~하지 말걸",
+    "nuance": "이미 지나간 일에 대한 후회 1순위 표현입니다. should have는 '슈더브(should've)', shouldn't have는 '슈든터브'로 자연스럽게 발음합니다.",
+    "examples": [
+      {
+        "en": "I should've listened to you.",
+        "ko": "네 말 들을걸 그랬어."
+      },
+      {
+        "en": "I shouldn't have stayed up so late last night.",
+        "ko": "어젯밤에 그렇게 늦게까지 안 자고 있지 말걸."
+      },
+      {
+        "en": "I should've brought a bigger bag.",
+        "ko": "더 큰 가방을 가져올걸."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "My stomach hurts so much.",
+        "ko": "배가 너무 아파."
+      },
+      {
+        "speaker": "B",
+        "en": "You shouldn't have eaten that spicy ramen at midnight.",
+        "ko": "한밤중에 그 매운 라면 먹지 말았어야지."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "아침에 커피를 마시지 말걸.",
+        "en": "I shouldn't have had coffee this morning."
+      },
+      {
+        "ko": "좀 더 일찍 출발할걸.",
+        "en": "I should've left earlier."
+      },
+      {
+        "ko": "그때 그걸 살걸 그랬어.",
+        "en": "I should've bought it back then."
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "chapter": 5,
+    "chapterTitle": "걱정하고, 후회하고, 다음을 기약하고",
+    "pattern": "next time ~",
+    "meaning": "다음에, 다음에 ~하면",
+    "nuance": "앞에 'in'이나 'on'을 붙이지 않고 바로 'Next time + 주어 + 동사'로 씁니다. '다음에 ~할 때는'이라는 접속사 역할을 합니다.",
+    "examples": [
+      {
+        "en": "Next time I'll bring my own tumbler.",
+        "ko": "다음엔 내 텀블러를 가져와야겠어."
+      },
+      {
+        "en": "Next time you're in town, let's grab coffee.",
+        "ko": "다음에 이 근처 오면 커피 한잔하자."
+      },
+      {
+        "en": "Let's try that pasta place next time.",
+        "ko": "다음엔 저 파스타 집 가보자."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Sorry I couldn't stay longer today.",
+        "ko": "오늘 더 오래 못 있어서 미안해."
+      },
+      {
+        "speaker": "B",
+        "en": "No worries! Next time we'll have more time to talk.",
+        "ko": "괜찮아! 다음엔 더 길게 얘기하자."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "다음에 만날 때는 내가 살게.",
+        "en": "Next time we meet, it's on me."
+      },
+      {
+        "ko": "다음엔 더 꼼꼼하게 확인해야지.",
+        "en": "Next time I'll check more carefully."
+      },
+      {
+        "ko": "다음에 여기 오면 꼭 창가 자리에 앉자.",
+        "en": "Next time we come here, let's sit by the window."
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "It looks like ~",
+    "meaning": "~하려나 보네",
+    "nuance": "눈앞의 상황이나 낌새를 보고 '~인 것 같네 / ~하려나 보네'라고 추측할 때 씁니다. 뒤에 명사도, 주어+동사 문장도 다 올 수 있습니다.",
+    "examples": [
+      {
+        "en": "It looks like it's going to rain.",
+        "ko": "비 오려나 보네."
+      },
+      {
+        "en": "It looks like everyone is already here.",
+        "ko": "다들 벌써 와 있나 보네."
+      },
+      {
+        "en": "It looks like we're going to be a bit late.",
+        "ko": "우리 좀 늦을 것 같네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why are all the cars slowing down?",
+        "ko": "차들이 왜 다 속도를 줄이지?"
+      },
+      {
+        "speaker": "B",
+        "en": "It looks like there's road construction ahead.",
+        "ko": "앞에서 도로 공사하나 보네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 야근해야 하려나 보네.",
+        "en": "It looks like I'll have to work late today."
+      },
+      {
+        "ko": "그 가게 문 닫았나 보네.",
+        "en": "It looks like the shop is closed."
+      },
+      {
+        "ko": "곧 눈이 그치려나 보네.",
+        "en": "It looks like the snow is going to stop soon."
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "Look how ~",
+    "meaning": "~한 것 좀 봐",
+    "nuance": "감탄하거나 놀랄 때 상대의 시선을 끌며 쓰는 표현입니다. 'Look how + 형용사/부사 + 주어 + 동사' 어순으로 말합니다.",
+    "examples": [
+      {
+        "en": "Look how clean the car is now!",
+        "ko": "차 지금 깨끗해진 것 좀 봐!"
+      },
+      {
+        "en": "Look how fast this year went by.",
+        "ko": "올해가 얼마나 빨리 지나갔는지 좀 봐."
+      },
+      {
+        "en": "Look how crowded the subway is today.",
+        "ko": "오늘 지하철 사람 많은 것 좀 봐."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Look how gorgeous the sunset is!",
+        "ko": "저 노을 엄청 예쁜 것 좀 봐!"
+      },
+      {
+        "speaker": "B",
+        "en": "Whoa, the whole sky turned orange.",
+        "ko": "우와, 하늘 전체가 주황색으로 변했네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "날씨 좋은 것 좀 봐.",
+        "en": "Look how nice the weather is."
+      },
+      {
+        "ko": "강아지 귀여운 것 좀 봐.",
+        "en": "Look how cute that puppy is."
+      },
+      {
+        "ko": "저 줄 긴 것 좀 봐.",
+        "en": "Look how long that line is."
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "It's gotten -er",
+    "meaning": "~해졌네",
+    "nuance": "과거와 비교해 지금 상태가 변했을 때 'It has gotten + 비교급'을 씁니다. 날씨·가격·분위기 변화를 말할 때 단골 패턴입니다.",
+    "examples": [
+      {
+        "en": "It's gotten much colder this week.",
+        "ko": "이번 주에 훨씬 추워졌네."
+      },
+      {
+        "en": "The days have gotten a lot shorter.",
+        "ko": "해가 엄청 짧아졌네."
+      },
+      {
+        "en": "Traffic has gotten way worse lately.",
+        "ko": "요즘 차가 훨씬 더 막히네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you notice the coffee price went up?",
+        "ko": "커피값 오른 거 봤어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, everything has gotten so much more expensive.",
+        "ko": "응, 모든 게 진짜 너무 비싸졌어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "밤에 꽤 쌀쌀해졌네.",
+        "en": "It's gotten pretty chilly at night."
+      },
+      {
+        "ko": "이 앱이 훨씬 빨라졌네.",
+        "en": "This app has gotten much faster."
+      },
+      {
+        "ko": "요즘 길이 많이 좋아졌네.",
+        "en": "The roads have gotten a lot better lately."
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "I can't tell if ~",
+    "meaning": "~인지 모르겠네",
+    "nuance": "단순히 정보가 없어 모를 때(I don't know)와 달리, 겉으로 봐서는 분간·구분이 안 갈 때 'can't tell'을 씁니다.",
+    "examples": [
+      {
+        "en": "I can't tell if he's joking or being serious.",
+        "ko": "그가 농담하는 건지 진담인지 모르겠네."
+      },
+      {
+        "en": "I can't tell if this milk is still fresh.",
+        "ko": "이 우유 아직 신선한지 상했는지 모르겠네."
+      },
+      {
+        "en": "I can't tell if the heater is even on.",
+        "ko": "히터가 켜져 있긴 한 건지 모르겠네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Is that signal green or yellow?",
+        "ko": "저 신호등 초록불이야 노란불이야?"
+      },
+      {
+        "speaker": "B",
+        "en": "The sun is so bright, I can't tell if it changed.",
+        "ko": "햇빛이 너무 눈부셔서 바뀌었는지 구분이 안 가."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 색이 남색인지 검정인지 모르겠네.",
+        "en": "I can't tell if this is navy or black."
+      },
+      {
+        "ko": "그녀가 화난 건지 피곤한 건지 모르겠네.",
+        "en": "I can't tell if she's angry or just tired."
+      },
+      {
+        "ko": "밖에 비가 오는지 안 오는지 모르겠네.",
+        "en": "I can't tell if it's raining outside."
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "It needs to be -er",
+    "meaning": "더 ~해야 돼",
+    "nuance": "무언가가 기준에 조금 못 미칠 때 부드럽고 객관적으로 개선점을 말하는 표현입니다. 업무 피드백이나 요리·환경 묘사에 유용합니다.",
+    "examples": [
+      {
+        "en": "The font needs to be bigger.",
+        "ko": "글씨 크기가 좀 더 커야 돼."
+      },
+      {
+        "en": "This soup needs to be a little hotter.",
+        "ko": "이 수프 좀 더 뜨거워야 돼."
+      },
+      {
+        "en": "Our explanation needs to be clearer.",
+        "ko": "우리 설명이 더 명확해야 돼."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "What do you think of this slide?",
+        "ko": "이 슬라이드 어때 보여?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's good, but the layout needs to be simpler.",
+        "ko": "좋은데, 레이아웃이 좀 더 단순해야 할 것 같아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "방이 좀 더 밝아야 돼.",
+        "en": "The room needs to be brighter."
+      },
+      {
+        "ko": "소리가 좀 더 커야 돼.",
+        "en": "The volume needs to be louder."
+      },
+      {
+        "ko": "보고서가 좀 더 짧아야 돼.",
+        "en": "The report needs to be shorter."
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "There are too many ~",
+    "meaning": "~가 너무 많아",
+    "nuance": "셀 수 있는 복수명사 앞에 씁니다. 셀 수 없는 명사(트래픽, 이메일 업무량 등)는 'There is too much ~'로 바꿉니다.",
+    "examples": [
+      {
+        "en": "There are too many cars on the road today.",
+        "ko": "오늘 도로에 차가 너무 많아."
+      },
+      {
+        "en": "There are too many notifications on my phone.",
+        "ko": "폰에 알림이 너무 많아."
+      },
+      {
+        "en": "There are too many options on this menu.",
+        "ko": "이 메뉴판엔 선택지가 너무 많아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why don't we go to that new mall?",
+        "ko": "그 새로 생긴 몰에 갈까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not on a Saturday. There are too many people.",
+        "ko": "토요일엔 안 돼. 사람이 너무 많아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 회의가 너무 많아.",
+        "en": "There are too many meetings today."
+      },
+      {
+        "ko": "여기 모기가 너무 많아.",
+        "en": "There are too many mosquitoes here."
+      },
+      {
+        "ko": "이 동네엔 카페가 너무 많아.",
+        "en": "There are too many cafes in this neighborhood."
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "keep -ing",
+    "meaning": "자꾸 ~해",
+    "nuance": "원하지 않는데 어떤 일이 반복되거나 멈추지 않을 때(짜증·당황), 혹은 꾸준히 뭔가를 계속할 때 씁니다. 뒤에 반드시 동명사(-ing)가 옵니다.",
+    "examples": [
+      {
+        "en": "My phone keeps disconnecting from Bluetooth.",
+        "ko": "폰 블루투스가 자꾸 끊겨."
+      },
+      {
+        "en": "I keep forgetting his last name.",
+        "ko": "그 사람 성을 자꾸 까먹네."
+      },
+      {
+        "en": "He keeps checking his watch.",
+        "ko": "그가 자꾸 시계를 보네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you okay? You look frustrated.",
+        "ko": "괜찮아? 답답해 보이는데."
+      },
+      {
+        "speaker": "B",
+        "en": "The app keeps crashing every time I save.",
+        "ko": "저장할 때마다 앱이 자꾸 꺼져."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "기침이 자꾸 나와.",
+        "en": "I keep coughing."
+      },
+      {
+        "ko": "네비게이션이 자꾸 경로를 재탐색해.",
+        "en": "The GPS keeps rerouting."
+      },
+      {
+        "ko": "같은 실수를 자꾸 하게 되네.",
+        "en": "I keep making the same mistake."
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "chapter": 6,
+    "chapterTitle": "현재 상태에 대한 반응과 묘사",
+    "pattern": "It's -ing",
+    "meaning": "(느낌이) ~하네",
+    "nuance": "사물이나 상황이 주는 감정·인상을 말할 때는 -ed가 아니라 -ing 형용사(annoying, refreshing, confusing, relaxing 등)를 써야 합니다.",
+    "examples": [
+      {
+        "en": "Driving in heavy rain is really stressful and tiring.",
+        "ko": "폭우 속 운전은 진짜 스트레스받고 피곤해."
+      },
+      {
+        "en": "It's so refreshing to get some fresh air.",
+        "ko": "바깥 공기 쐬니까 너무 상쾌하네."
+      },
+      {
+        "en": "This manual is a bit confusing.",
+        "ko": "이 매뉴얼 좀 헷갈리네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How's the new audio course?",
+        "ko": "새 오디오 강의 어때?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's surprisingly engaging. Time flies!",
+        "ko": "의외로 몰입감 있어. 시간이 훅 가네!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "기다리는 거 진짜 지루하네.",
+        "en": "Waiting is so boring."
+      },
+      {
+        "ko": "그 뉴스 듣고 좀 충격적이네.",
+        "en": "That news is pretty shocking."
+      },
+      {
+        "ko": "이 음악 듣니까 마음 편해지네.",
+        "en": "This music is so relaxing."
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "What should I ~?",
+    "meaning": "뭘 ~하지?",
+    "nuance": "혼자 고민할 때나 상대에게 가볍게 의견을 구할 때 가장 먼저 튀어나와야 할 패턴입니다.",
+    "examples": [
+      {
+        "en": "What should I have for lunch today?",
+        "ko": "오늘 점심 뭘 먹지?"
+      },
+      {
+        "en": "What should I wear to the outdoor wedding?",
+        "ko": "야외 결혼식에 뭘 입고 가지?"
+      },
+      {
+        "en": "What should I tell him if he asks?",
+        "ko": "그가 물어보면 뭐라고 말하지?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "What should I get for my mom's birthday?",
+        "ko": "엄마 생신 선물로 뭘 사드리지?"
+      },
+      {
+        "speaker": "B",
+        "en": "How about a nice scarf or a spa voucher?",
+        "ko": "좋은 스카프나 스파 이용권 어때?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 저녁 뭐 시켜 먹지?",
+        "en": "What should I order for dinner tonight?"
+      },
+      {
+        "ko": "주말에 뭘 하지?",
+        "en": "What should I do this weekend?"
+      },
+      {
+        "ko": "회의에서 뭐부터 얘기하지?",
+        "en": "What should I bring up first in the meeting?"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "Maybe I should ~ for a change",
+    "meaning": "오랜만에 ~나 해볼까?",
+    "nuance": "'for a change'는 '기분 전환 삼아 / 평소와 다르게'라는 뜻입니다. 맨 끝에 붙이면 원어민 감성이 확 살아납니다.",
+    "examples": [
+      {
+        "en": "Maybe I should take the subway for a change.",
+        "ko": "오랜만에 기분 전환 삼아 지하철이나 타볼까?"
+      },
+      {
+        "en": "Maybe I should cook dinner at home for a change.",
+        "ko": "오랜만에 집에서 저녁이나 해 먹을까?"
+      },
+      {
+        "en": "Maybe I should drink tea instead of coffee for a change.",
+        "ko": "오늘은 평소와 다르게 커피 대신 차나 마셔볼까?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Same Americano as usual?",
+        "ko": "늘 먹던 아메리카노로 할래?"
+      },
+      {
+        "speaker": "B",
+        "en": "Hmm, maybe I should try a latte for a change.",
+        "ko": "음, 오늘은 오랜만에 라떼나 마셔볼까?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오랜만에 책이나 좀 읽어볼까?",
+        "en": "Maybe I should read a book for a change."
+      },
+      {
+        "ko": "오랜만에 일찍 자볼까?",
+        "en": "Maybe I should go to bed early for a change."
+      },
+      {
+        "ko": "평소와 다르게 다른 길로 가볼까?",
+        "en": "Maybe I should take a different route for a change."
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "I'm still trying to decide ~",
+    "meaning": "아직 ~할지 고민 중이야",
+    "nuance": "'thinking about'보다 결정을 내리려고 저울질하는 느낌이 정확히 살아납니다. 뒤에 whether/if나 의문사+to를 붙입니다.",
+    "examples": [
+      {
+        "en": "I'm still trying to decide whether to buy a new car.",
+        "ko": "새 차를 살지 말지 아직 고민 중이야."
+      },
+      {
+        "en": "I'm still trying to decide where to go on vacation.",
+        "ko": "휴가를 어디로 갈지 아직 고민 중이야."
+      },
+      {
+        "en": "I'm still trying to decide which plan fits us best.",
+        "ko": "어떤 요금제가 우리한테 제일 맞을지 아직 고민 중이야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you signing up for the marathon?",
+        "ko": "마라톤 신청할 거야?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm still trying to decide if I can handle 10K.",
+        "ko": "10km를 뛸 수 있을지 아직 고민 중이야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 갈지 말지 아직 고민 중이야.",
+        "en": "I'm still trying to decide whether to go today."
+      },
+      {
+        "ko": "뭐 먹을지 아직 고민 중이야.",
+        "en": "I'm still trying to decide what to eat."
+      },
+      {
+        "ko": "어떤 색을 고를지 아직 고민 중이야.",
+        "en": "I'm still trying to decide which color to pick."
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "might have to ~",
+    "meaning": "~해야 할 수도 있겠는데",
+    "nuance": "상황에 따라 어쩔 수 없이 해야 할 가능성을 조심스럽게 말할 때 씁니다. 일정 변경이나 야근 예고할 때 아주 자주 쓰입니다.",
+    "examples": [
+      {
+        "en": "I might have to work this Saturday.",
+        "ko": "이번 토요일에 출근해야 할 수도 있겠는데."
+      },
+      {
+        "en": "We might have to reschedule the call.",
+        "ko": "통화 일정을 다시 잡아야 할 수도 있겠어."
+      },
+      {
+        "en": "You might have to restart your computer.",
+        "ko": "컴퓨터를 재부팅해야 할 수도 있겠는데."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are we going to finish on time?",
+        "ko": "우리 제시간에 끝낼 수 있을까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, we might have to stay an extra hour.",
+        "ko": "솔직히 한 시간 더 남아야 할 수도 있겠어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "택시 타야 할 수도 있겠는데.",
+        "en": "I might have to take a taxi."
+      },
+      {
+        "ko": "우산 하나 사야 할 수도 있겠어.",
+        "en": "I might have to buy an umbrella."
+      },
+      {
+        "ko": "내일 다시 와야 할 수도 있겠는데.",
+        "en": "We might have to come back tomorrow."
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "It wouldn't hurt to ~",
+    "meaning": "~한다고 나쁠 건 없지",
+    "nuance": "'손해 볼 건 없지 / 밑져야 본전이지'라는 뜻으로, 부담 없이 무언가를 제안하거나 스스로 시도해 보려 할 때 씁니다.",
+    "examples": [
+      {
+        "en": "It wouldn't hurt to ask.",
+        "ko": "물어본다고 나쁠 건 없지."
+      },
+      {
+        "en": "It wouldn't hurt to leave ten minutes early.",
+        "ko": "10분 일찍 출발한다고 손해 볼 건 없지."
+      },
+      {
+        "en": "It wouldn't hurt to double-check the numbers.",
+        "ko": "숫자 한 번 더 확인한다고 나쁠 건 없지."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you think they'll give us a discount?",
+        "ko": "할인해 줄까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not sure, but it wouldn't hurt to ask.",
+        "ko": "글쎄, 근데 물어본다고 손해 볼 건 없지."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "한 번 시도해 본다고 나쁠 건 없지.",
+        "en": "It wouldn't hurt to try."
+      },
+      {
+        "ko": "여벌 옷 챙겨 간다고 나쁠 건 없지.",
+        "en": "It wouldn't hurt to pack extra clothes."
+      },
+      {
+        "ko": "미리 전화해 본다고 나쁠 건 없지.",
+        "en": "It wouldn't hurt to call ahead."
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "chapter": 7,
+    "chapterTitle": "앞으로 어떻게 할지에 대한 고민과 결정",
+    "pattern": "I think/guess I'll just ~",
+    "meaning": "그냥 ~해야겠다",
+    "nuance": "고민 끝에 가볍게 마음을 정할 때 씁니다. 'I guess I'll just'는 약간 체념하거나 무난한 선택을 고르는 뉘앙스입니다.",
+    "examples": [
+      {
+        "en": "I think I'll just stay home tonight.",
+        "ko": "오늘 밤엔 그냥 집에 있어야겠다."
+      },
+      {
+        "en": "I guess I'll just grab a quick bite.",
+        "ko": "그냥 간단하게 뭐 좀 먹어야겠다."
+      },
+      {
+        "en": "I think I'll just walk from here.",
+        "ko": "여기선 그냥 걸어가야겠다."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you waiting for the bus?",
+        "ko": "버스 기다릴 거야?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's 20 minutes away. I guess I'll just call a cab.",
+        "ko": "20분이나 남았네. 그냥 택시 불러야겠다."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그냥 아메리카노 마셔야겠다.",
+        "en": "I think I'll just get an Americano."
+      },
+      {
+        "ko": "오늘은 그냥 일찍 자야겠다.",
+        "en": "I guess I'll just go to bed early today."
+      },
+      {
+        "ko": "그냥 내일 아침에 처리해야겠다.",
+        "en": "I think I'll just handle it tomorrow morning."
+      }
+    ]
+  },
+  {
+    "day": 44,
+    "chapter": 8,
+    "chapterTitle": "하겠다는 결심, 하지 않겠다는 다짐",
+    "pattern": "I've been meaning to ~",
+    "meaning": "안 그래도 ~하려고 했는데",
+    "nuance": "전부터 계속 마음먹고 있었지만 아직 못 한 일을 말할 때 씁니다. '안 그래도 연락하려던 참이었어!'의 원어민 정석 표현입니다.",
+    "examples": [
+      {
+        "en": "I've been meaning to call you all week.",
+        "ko": "안 그래도 이번 주 내내 너한테 전화하려고 했어."
+      },
+      {
+        "en": "I've been meaning to clean out my car.",
+        "ko": "안 그래도 차 청소 좀 하려고 했는데."
+      },
+      {
+        "en": "I've been meaning to check out that bakery.",
+        "ko": "안 그래도 저 빵집 한 번 가보려고 했는데."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Have you watched that documentary yet?",
+        "ko": "그 다큐멘터리 봤어?"
+      },
+      {
+        "speaker": "B",
+        "en": "I've been meaning to watch it, maybe this weekend!",
+        "ko": "안 그래도 보려고 했는데, 이번 주말에 보려고!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "안 그래도 너한테 물어보려고 했는데.",
+        "en": "I've been meaning to ask you."
+      },
+      {
+        "ko": "안 그래도 치과 예약 잡으려고 했는데.",
+        "en": "I've been meaning to make a dentist appointment."
+      },
+      {
+        "ko": "안 그래도 영어 공부 다시 시작하려고 했는데.",
+        "en": "I've been meaning to start studying English again."
+      }
+    ]
+  },
+  {
+    "day": 45,
+    "chapter": 8,
+    "chapterTitle": "하겠다는 결심, 하지 않겠다는 다짐",
+    "pattern": "I decided to ~",
+    "meaning": "~하기로 했어",
+    "nuance": "고민을 끝내고 확실히 내린 결정을 담백하게 전달할 때 씁니다. 부정형은 'I decided not to ~(~하지 않기로 했어)'입니다.",
+    "examples": [
+      {
+        "en": "I decided to take a day off on Friday.",
+        "ko": "금요일에 하루 쉬기로 했어."
+      },
+      {
+        "en": "I decided to cut back on caffeine.",
+        "ko": "카페인을 좀 줄이기로 했어."
+      },
+      {
+        "en": "I decided not to renew that subscription.",
+        "ko": "그 구독은 연장하지 않기로 했어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you end up buying the tablet?",
+        "ko": "결국 태블릿 샀어?"
+      },
+      {
+        "speaker": "B",
+        "en": "No, I decided to wait for the next model.",
+        "ko": "아니, 다음 모델 기다리기로 했어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "매일 10분씩 영어 말하기 연습하기로 했어.",
+        "en": "I decided to practice speaking English for 10 minutes every day."
+      },
+      {
+        "ko": "이번 주말엔 집에서 푹 쉬기로 했어.",
+        "en": "I decided to just rest at home this weekend."
+      },
+      {
+        "ko": "그 모임엔 안 가기로 했어.",
+        "en": "I decided not to go to that gathering."
+      }
+    ]
+  },
+  {
+    "day": 46,
+    "chapter": 8,
+    "chapterTitle": "하겠다는 결심, 하지 않겠다는 다짐",
+    "pattern": "I promise I'll ~",
+    "meaning": "꼭 ~할게",
+    "nuance": "단순히 'I'll ~'보다 진심을 담아 안심시킬 때 씁니다. 부정형은 'I promise I won't ~(~절대 안 할게)'입니다.",
+    "examples": [
+      {
+        "en": "I promise I'll be on time tomorrow.",
+        "ko": "내일은 꼭 제시간에 갈게."
+      },
+      {
+        "en": "I promise I'll text you as soon as I land.",
+        "ko": "착륙하자마자 꼭 문자할게."
+      },
+      {
+        "en": "I promise I won't forget this time.",
+        "ko": "이번엔 절대 안 까먹을게."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Don't stay at the office too late tonight.",
+        "ko": "오늘 회사에 너무 늦게까지 있지 마."
+      },
+      {
+        "speaker": "B",
+        "en": "I promise I'll leave by seven.",
+        "ko": "7시 전엔 꼭 퇴근할게."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "주말에 꼭 전화할게.",
+        "en": "I promise I'll call you this weekend."
+      },
+      {
+        "ko": "오늘 안으로 꼭 보내줄게.",
+        "en": "I promise I'll send it by today."
+      },
+      {
+        "ko": "아무한테도 절대 말 안 할게.",
+        "en": "I promise I won't tell anyone."
+      }
+    ]
+  },
+  {
+    "day": 47,
+    "chapter": 8,
+    "chapterTitle": "하겠다는 결심, 하지 않겠다는 다짐",
+    "pattern": "I'm never -ing again",
+    "meaning": "다시는 안 ~해",
+    "nuance": "고생하거나 데인 뒤 '다시는 안 한다!'고 강하게 다짐할 때 현재진행형(be never -ing)을 쓰면 단호한 의지가 살아납니다.",
+    "examples": [
+      {
+        "en": "I'm never driving downtown on a Friday night again.",
+        "ko": "금요일 밤에 시내 운전은 다시는 안 해."
+      },
+      {
+        "en": "I'm never skipping breakfast again.",
+        "ko": "아침은 다시는 안 거를 거야."
+      },
+      {
+        "en": "I'm never buying cheap chargers again.",
+        "ko": "싼 충전기는 다시는 안 사."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How was the all-you-can-eat buffet?",
+        "ko": "무한리필 뷔페 어땠어?"
+      },
+      {
+        "speaker": "B",
+        "en": "I ate way too much. I'm never eating that late again.",
+        "ko": "너무 과식했어. 그렇게 늦게 먹는 건 다시는 안 해."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "다시는 거기 안 가.",
+        "en": "I'm never going there again."
+      },
+      {
+        "ko": "다시는 밤새지 않을 거야.",
+        "en": "I'm never pulling an all-nighter again."
+      },
+      {
+        "ko": "다시는 빈속에 커피 안 마셔.",
+        "en": "I'm never drinking coffee on an empty stomach again."
+      }
+    ]
+  },
+  {
+    "day": 48,
+    "chapter": 8,
+    "chapterTitle": "하겠다는 결심, 하지 않겠다는 다짐",
+    "pattern": "Let's not ~",
+    "meaning": "~하지 말자",
+    "nuance": "상대와 함께 어떤 행동을 피하자고 제안할 때 씁니다. 'Don't let's'보다 훨씬 자연스러운 현대 구어체입니다.",
+    "examples": [
+      {
+        "en": "Let's not rush this decision.",
+        "ko": "이 결정 너무 서두르지 말자."
+      },
+      {
+        "en": "Let's not talk about work over dinner.",
+        "ko": "저녁 먹으면서 일 얘기는 하지 말자."
+      },
+      {
+        "en": "Let's not overcomplicate things.",
+        "ko": "일을 너무 복잡하게 만들지 말자."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Should we also check the backup plan?",
+        "ko": "백업 플랜도 지금 다 점검할까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Let's not stress about it tonight. We can check tomorrow.",
+        "ko": "오늘 밤엔 그걸로 스트레스받지 말자. 내일 확인하면 돼."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "너무 늦게까지 있지 말자.",
+        "en": "Let's not stay out too late."
+      },
+      {
+        "ko": "그걸로 싸우지 말자.",
+        "en": "Let's not argue about it."
+      },
+      {
+        "ko": "시간 낭비하지 말자.",
+        "en": "Let's not waste time."
+      }
+    ]
+  },
+  {
+    "day": 49,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "I don't think I can ~",
+    "meaning": "못 ~할 것 같아",
+    "nuance": "영어는 부정을 앞쪽(I don't think)으로 빼는 습관이 있습니다. 'I think I can't' 대신 반드시 'I don't think I can'으로 말하세요.",
+    "examples": [
+      {
+        "en": "I don't think I can make it by six.",
+        "ko": "6시까지 못 갈 것 같아."
+      },
+      {
+        "en": "I don't think I can finish all of this today.",
+        "ko": "오늘 이거 다 못 끝낼 것 같아."
+      },
+      {
+        "en": "I don't think I can eat another bite.",
+        "ko": "한 입도 더 못 먹을 것 같아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Can you cover the 9 AM call tomorrow?",
+        "ko": "내일 아침 9시 콜 대신 들어가 줄 수 있어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sorry, I don't think I can make it. I'll be on the road.",
+        "ko": "미안, 못 들어갈 것 같아. 그때 운전 중일 거야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 운동 못 갈 것 같아.",
+        "en": "I don't think I can go to the gym today."
+      },
+      {
+        "ko": "그 약속 못 지킬 것 같아.",
+        "en": "I don't think I can keep that promise."
+      },
+      {
+        "ko": "혼자서는 못 들 것 같아.",
+        "en": "I don't think I can lift it by myself."
+      }
+    ]
+  },
+  {
+    "day": 50,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "I don't know if ~",
+    "meaning": "~인지 모르겠어",
+    "nuance": "확신이 없거나 완곡하게 거절·망설임을 표현할 때 아주 유용합니다. 'I'm not sure if ~'와 바꿔 쓸 수 있습니다.",
+    "examples": [
+      {
+        "en": "I don't know if I have time for that.",
+        "ko": "그럴 시간이 있을지 모르겠어."
+      },
+      {
+        "en": "I don't know if this is the right direction.",
+        "ko": "이 방향이 맞는지 모르겠어."
+      },
+      {
+        "en": "I don't know if it's worth the price.",
+        "ko": "그 가격 값을 하는지 모르겠어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Want to try the new Thai restaurant?",
+        "ko": "새로 생긴 태국 식당 가볼래?"
+      },
+      {
+        "speaker": "B",
+        "en": "I don't know if they have non-spicy options.",
+        "ko": "안 매운 메뉴가 있을지 모르겠네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이게 좋은 생각인지 모르겠어.",
+        "en": "I don't know if this is a good idea."
+      },
+      {
+        "ko": "그가 오늘 올지 모르겠어.",
+        "en": "I don't know if he's coming today."
+      },
+      {
+        "ko": "주차 공간이 있을지 모르겠어.",
+        "en": "I don't know if there's any parking."
+      }
+    ]
+  },
+  {
+    "day": 51,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "It's too late to ~",
+    "meaning": "~하기에는 너무 늦었어",
+    "nuance": "시간이 지나 이미 기회를 놓쳤거나, 밤이 너무 깊어 망설여질 때 씁니다. 'It's never too late to ~'로 응용하면 '절대 늦지 않았다'가 됩니다.",
+    "examples": [
+      {
+        "en": "It's too late to cancel the order now.",
+        "ko": "지금 주문 취소하기엔 너무 늦었어."
+      },
+      {
+        "en": "It's too late to drink coffee.",
+        "ko": "커피 마시기엔 너무 늦은 시간이야."
+      },
+      {
+        "en": "It's too late to change our minds.",
+        "ko": "마음 바꾸기엔 너무 늦었어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Should we go back and grab the camera?",
+        "ko": "돌아가서 카메라 챙겨 올까?"
+      },
+      {
+        "speaker": "B",
+        "en": "It's too late to turn back now. We'll just use our phones.",
+        "ko": "지금 돌아가기엔 너무 늦었어. 그냥 폰으로 찍자."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "전화하기엔 너무 늦은 시간이야.",
+        "en": "It's too late to call him."
+      },
+      {
+        "ko": "지금 출발하기엔 너무 늦었어.",
+        "en": "It's too late to leave now."
+      },
+      {
+        "ko": "후회하기엔 너무 늦었어.",
+        "en": "It's too late to regret it."
+      }
+    ]
+  },
+  {
+    "day": 52,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "I don't feel like -ing",
+    "meaning": "(왠지) ~하고 싶지 않아",
+    "nuance": "'I don't want to'보다 훨씬 부드럽고 일상적입니다. '그냥 기분이 안 내킨다 / 귀찮다'는 뉘앙스이며, 뒤에 명사(I don't feel like pizza)도 바로 올 수 있습니다.",
+    "examples": [
+      {
+        "en": "I don't feel like cooking tonight.",
+        "ko": "오늘 밤엔 왠지 요리하기 싫어."
+      },
+      {
+        "en": "I don't feel like going out in this rain.",
+        "ko": "이 비에 나가기 너무 귀찮아."
+      },
+      {
+        "en": "I don't feel like talking to anyone right now.",
+        "ko": "지금은 아무랑도 얘기하고 싶지 않아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Wanna go for a quick run?",
+        "ko": "잠깐 러닝하러 갈래?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I don't feel like moving at all today.",
+        "ko": "솔직히 오늘은 아예 움직이고 싶지가 않아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 운전하기 싫다.",
+        "en": "I don't feel like driving today."
+      },
+      {
+        "ko": "지금 일할 기분이 아니야.",
+        "en": "I don't feel like working right now."
+      },
+      {
+        "ko": "오늘 밤엔 술 마시고 싶지 않아.",
+        "en": "I don't feel like drinking tonight."
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "Am I supposed to ~?",
+    "meaning": "~해야 하는 거야?",
+    "nuance": "규칙·기대·절차상 내가 이걸 하는 게 맞는지 확인하거나, 약간 황당·귀찮을 때 '내가 이걸 해야 돼?' 하고 되물을 때 씁니다.",
+    "examples": [
+      {
+        "en": "Am I supposed to sign here?",
+        "ko": "여기에 서명해야 하는 거예요?"
+      },
+      {
+        "en": "Am I supposed to bring anything to the party?",
+        "ko": "파티에 뭐 챙겨가야 하는 거야?"
+      },
+      {
+        "en": "Am I supposed to wait until they call my name?",
+        "ko": "이름 부를 때까지 기다려야 하는 건가요?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you submit the expense form?",
+        "ko": "경비 청구서 제출했어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, am I supposed to submit it before Friday?",
+        "ko": "잠깐, 금요일 전까지 내야 하는 거야?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이걸 내가 다 읽어야 하는 거야?",
+        "en": "Am I supposed to read all of this?"
+      },
+      {
+        "ko": "여기서 신발 벗어야 하는 거예요?",
+        "en": "Am I supposed to take off my shoes here?"
+      },
+      {
+        "ko": "지금 답장해야 하는 거야?",
+        "en": "Am I supposed to reply right now?"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "chapter": 9,
+    "chapterTitle": "자신 없거나, 귀찮거나, 더는 할 수 없을 때",
+    "pattern": "I can't ~ anymore",
+    "meaning": "더는 못 ~해",
+    "nuance": "한계에 다다랐을 때 씁니다. 'I can't take it anymore(더는 못 참겠어)', 'I can't focus anymore(더는 집중이 안 돼)' 등이 단골입니다.",
+    "examples": [
+      {
+        "en": "I can't focus anymore. Let's take five.",
+        "ko": "더는 집중이 안 돼. 5분만 쉬자."
+      },
+      {
+        "en": "I can't handle this heat anymore.",
+        "ko": "이 더위 더는 못 견디겠어."
+      },
+      {
+        "en": "I can't keep my eyes open anymore.",
+        "ko": "더는 눈을 못 뜨겠어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Just one more set of squats!",
+        "ko": "스쿼트 딱 한 세트만 더!"
+      },
+      {
+        "speaker": "B",
+        "en": "No way, my legs are shaking. I can't do it anymore.",
+        "ko": "절대 안 돼, 다리가 후들거려. 더는 못 해."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "더는 못 기다리겠어.",
+        "en": "I can't wait anymore."
+      },
+      {
+        "ko": "더는 못 먹겠어, 배 터질 것 같아.",
+        "en": "I can't eat anymore, I'm stuffed."
+      },
+      {
+        "ko": "이 소음 더는 못 참겠어.",
+        "en": "I can't stand this noise anymore."
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "chapter": 10,
+    "chapterTitle": "요즘 가장 꽂혀 있는 것, 앞으로 기대되는 것",
+    "pattern": "I love the ~",
+    "meaning": "~이 너무 좋다",
+    "nuance": "특정한 분위기, 맛, 디자인 등을 콕 집어 칭찬할 때 정관사 'the'를 써서 'I love the vibe / design / smell'처럼 말하면 아주 자연스럽습니다.",
+    "examples": [
+      {
+        "en": "I love the vibe of this coffee shop.",
+        "ko": "이 카페 분위기가 너무 좋다."
+      },
+      {
+        "en": "I love the color of your new jacket.",
+        "ko": "네 새 재킷 색깔이 너무 예쁘다."
+      },
+      {
+        "en": "I love the sound of rain when I'm indoors.",
+        "ko": "실내에 있을 때 듣는 빗소리가 너무 좋아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "First time at this bakery?",
+        "ko": "이 빵집 처음 와봐?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes! I love the smell of fresh bread in here.",
+        "ko": "응! 여기 갓 구운 빵 냄새가 너무 좋다."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 동네 조용한 분위기가 너무 좋아.",
+        "en": "I love the quiet vibe of this neighborhood."
+      },
+      {
+        "ko": "이 차 승차감이 너무 좋다.",
+        "en": "I love the ride of this car."
+      },
+      {
+        "ko": "오늘 하늘 색깔이 너무 좋다.",
+        "en": "I love the color of the sky today."
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "chapter": 10,
+    "chapterTitle": "요즘 가장 꽂혀 있는 것, 앞으로 기대되는 것",
+    "pattern": "I love how ~",
+    "meaning": "~해서 너무 좋아",
+    "nuance": "단순한 명사가 아니라 '~하는 점/방식이 너무 마음에 든다'는 고급 칭찬·감탄 패턴입니다. how 뒤에 완전한 문장을 붙입니다.",
+    "examples": [
+      {
+        "en": "I love how easy this app is to use.",
+        "ko": "이 앱은 쓰기 쉬워서 너무 좋아."
+      },
+      {
+        "en": "I love how quiet it is early in the morning.",
+        "ko": "이른 아침엔 조용해서 너무 좋아."
+      },
+      {
+        "en": "I love how he always explains things clearly.",
+        "ko": "그 사람이 항상 명쾌하게 설명해 줘서 너무 좋아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you like your new office?",
+        "ko": "새 사무실 마음에 들어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I love how much natural light comes in.",
+        "ko": "응, 자연 채광이 많이 들어와서 너무 좋아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 식당은 음식이 빨리 나와서 너무 좋아.",
+        "en": "I love how fast the food comes out at this restaurant."
+      },
+      {
+        "ko": "네가 늘 긍정적이라서 너무 좋아.",
+        "en": "I love how positive you always are."
+      },
+      {
+        "ko": "여기 주차장이 넓어서 너무 좋아.",
+        "en": "I love how spacious the parking lot is here."
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "chapter": 10,
+    "chapterTitle": "요즘 가장 꽂혀 있는 것, 앞으로 기대되는 것",
+    "pattern": "my new favorite",
+    "meaning": "요즘 내 최애",
+    "nuance": "최근에 빠져든 최애 드라마, 카페, 노래, 음식 등을 소개할 때 쓰는 깔끔한 표현입니다. 'This is my new favorite ~'로 씁니다.",
+    "examples": [
+      {
+        "en": "This podcast is my new favorite.",
+        "ko": "이 팟캐스트가 요즘 내 최애야."
+      },
+      {
+        "en": "That matcha latte is my new favorite drink.",
+        "ko": "저 말차 라떼가 요즘 내 최애 음료야."
+      },
+      {
+        "en": "This neighborhood has become my new favorite hangout spot.",
+        "ko": "이 동네가 요즘 내 최애 아지트가 됐어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "You've been listening to that playlist all week.",
+        "ko": "이번 주 내내 그 플레이리스트만 듣네."
+      },
+      {
+        "speaker": "B",
+        "en": "I know, it's my new favorite driving music.",
+        "ko": "맞아, 요즘 내 최애 드라이브 음악이야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 드라마가 요즘 내 최애야.",
+        "en": "This show is my new favorite."
+      },
+      {
+        "ko": "저 국밥집이 요즘 내 최애 맛집이야.",
+        "en": "That soup place is my new favorite restaurant."
+      },
+      {
+        "ko": "이 운동화가 요즘 내 최애 신발이야.",
+        "en": "These sneakers are my new favorite shoes."
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "chapter": 10,
+    "chapterTitle": "요즘 가장 꽂혀 있는 것, 앞으로 기대되는 것",
+    "pattern": "look forward to ~",
+    "meaning": "~가 기대돼",
+    "nuance": "to가 전치사라서 뒤에 반드시 명사 또는 동명사(-ing)가 옵니다! 'I'm looking forward to seeing you'처럼 진행형으로 말하면 친근합니다.",
+    "examples": [
+      {
+        "en": "I'm really looking forward to the long weekend.",
+        "ko": "긴 연휴가 진짜 기대돼."
+      },
+      {
+        "en": "I'm looking forward to working with you.",
+        "ko": "함께 일하게 되어 기대됩니다."
+      },
+      {
+        "en": "I've been looking forward to this concert for months.",
+        "ko": "이 콘서트를 몇 달 동안 기대해 왔어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "See you at the workshop on Thursday!",
+        "ko": "목요일 워크숍에서 봐요!"
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds great! I'm looking forward to it.",
+        "ko": "좋아요! 기대하고 있을게요."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "여름 휴가가 너무 기대돼.",
+        "en": "I'm really looking forward to my summer vacation."
+      },
+      {
+        "ko": "너 다시 만나는 거 기대돼.",
+        "en": "I'm looking forward to seeing you again."
+      },
+      {
+        "ko": "새 시즌 나오는 게 기대돼.",
+        "en": "I'm looking forward to the new season."
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "chapter": 10,
+    "chapterTitle": "요즘 가장 꽂혀 있는 것, 앞으로 기대되는 것",
+    "pattern": "I can't wait to ~",
+    "meaning": "빨리 ~하고 싶다",
+    "nuance": "look forward to보다 훨씬 들뜨고 참을 수 없을 만큼 설렐 때 씁니다. 뒤에 동사원형이 바로 와서 쓰기도 아주 편합니다.",
+    "examples": [
+      {
+        "en": "I can't wait to get home and lie down.",
+        "ko": "빨리 집에 가서 눕고 싶다."
+      },
+      {
+        "en": "I can't wait to try that new ramen shop.",
+        "ko": "그 새로 생긴 라멘집 빨리 가보고 싶다."
+      },
+      {
+        "en": "I can't wait to see their reaction.",
+        "ko": "그 사람들 반응이 너무 기대된다."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Only two days left until your trip!",
+        "ko": "여행까지 딱 이틀 남았네!"
+      },
+      {
+        "speaker": "B",
+        "en": "I know! I can't wait to unplug for a few days.",
+        "ko": "맞아! 며칠 동안 폰 끄고 푹 쉬고 싶어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "빨리 퇴근하고 싶다.",
+        "en": "I can't wait to get off work."
+      },
+      {
+        "ko": "빨리 여름이 왔으면 좋겠다.",
+        "en": "I can't wait for summer to come."
+      },
+      {
+        "ko": "빨리 너한테 보여주고 싶어.",
+        "en": "I can't wait to show you."
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "What's wrong with ~?",
+    "meaning": "~가 왜 이러지?",
+    "nuance": "기계가 고장 났을 때, 사람이 평소와 다를 때, 어떤 상황이 이상할 때 두루 씁니다. 'What's wrong with + 명사' 구조입니다.",
+    "examples": [
+      {
+        "en": "What's wrong with the Wi-Fi today?",
+        "ko": "오늘 와이파이가 왜 이러지?"
+      },
+      {
+        "en": "What's wrong with my wiper blades?",
+        "ko": "와이퍼가 왜 이러지?"
+      },
+      {
+        "en": "What's wrong with taking a short nap?",
+        "ko": "잠깐 낮잠 자는 게 뭐 어때서?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "The printer won't turn on again.",
+        "ko": "프린터가 또 안 켜져."
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously, what's wrong with that thing?",
+        "ko": "진짜 저거 왜 저러지?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "에어컨이 왜 이러지?",
+        "en": "What's wrong with the AC?"
+      },
+      {
+        "ko": "오늘 교통 상황이 왜 이러지?",
+        "en": "What's wrong with the traffic today?"
+      },
+      {
+        "ko": "네 목소리가 왜 그래? 감기 걸렸어?",
+        "en": "What's wrong with your voice? Do you have a cold?"
+      }
+    ]
+  },
+  {
+    "day": 61,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "Don't tell me ~",
+    "meaning": "설마 ~하는 건 아니겠지?",
+    "nuance": "듣고 싶지 않은 최악의 상황을 직감했을 때 '설마 ~라고는 하지 마!'라는 뉘앙스로 던집니다.",
+    "examples": [
+      {
+        "en": "Don't tell me you forgot your passport.",
+        "ko": "설마 여권 두고 온 건 아니겠지?"
+      },
+      {
+        "en": "Don't tell me the meeting got moved up.",
+        "ko": "설마 회의 시간이 앞당겨진 건 아니지?"
+      },
+      {
+        "en": "Don't tell me we're out of coffee.",
+        "ko": "설마 커피가 다 떨어진 건 아니겠지?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Uh, I have some bad news about our flight.",
+        "ko": "어, 우리 비행기 관련해서 안 좋은 소식이 있어."
+      },
+      {
+        "speaker": "B",
+        "en": "Don't tell me it got canceled!",
+        "ko": "설마 결항된 건 아니겠지!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "설마 차 키를 안에 두고 문 잠근 건 아니지?",
+        "en": "Don't tell me you locked the keys inside the car."
+      },
+      {
+        "ko": "설마 또 비 오는 건 아니지?",
+        "en": "Don't tell me it's raining again."
+      },
+      {
+        "ko": "설마 저장을 안 한 건 아니겠지?",
+        "en": "Don't tell me you didn't save it."
+      }
+    ]
+  },
+  {
+    "day": 62,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "can't be ~",
+    "meaning": "~일 리가 없어",
+    "nuance": "강한 부정 추측입니다. 'must be(~임에 틀림없어)'의 반대 표현으로 'must not be'가 아니라 반드시 'can't be'를 써야 합니다.",
+    "examples": [
+      {
+        "en": "That can't be true.",
+        "ko": "그게 사실일 리가 없어."
+      },
+      {
+        "en": "It can't be 6 o'clock already!",
+        "ko": "벌써 6시일 리가 없어!"
+      },
+      {
+        "en": "The repair cost can't be that high.",
+        "ko": "수리비가 그렇게 비쌀 리가 없어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I think that restaurant is closed on Mondays.",
+        "ko": "그 식당 월요일 휴무인 것 같아."
+      },
+      {
+        "speaker": "B",
+        "en": "It can't be. I ate there last Monday.",
+        "ko": "그럴 리가 없어. 나 지난주 월요일에 거기서 먹었어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그 사람이 벌써 퇴근했을 리가 없어.",
+        "en": "He can't be off work already."
+      },
+      {
+        "ko": "이게 전부일 리가 없어.",
+        "en": "This can't be all."
+      },
+      {
+        "ko": "그렇게 어려울 리가 없어.",
+        "en": "It can't be that hard."
+      }
+    ]
+  },
+  {
+    "day": 63,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "Why is it so ~?",
+    "meaning": "왜 이렇게 ~하지?",
+    "nuance": "날씨, 가격, 속도, 분위기 등에 대해 가볍게 불평하거나 의아해할 때 쓰는 초필수 패턴입니다.",
+    "examples": [
+      {
+        "en": "Why is it so humid today?",
+        "ko": "오늘 왜 이렇게 습하지?"
+      },
+      {
+        "en": "Why is it so hard to get a cab here?",
+        "ko": "여긴 왜 이렇게 택시 잡기가 힘들지?"
+      },
+      {
+        "en": "Why is it so quiet in the office?",
+        "ko": "사무실이 왜 이렇게 조용하지?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "A small iced latte is 7,000 won here.",
+        "ko": "여기 스몰 아이스 라떼가 7천 원이야."
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, why is it so expensive?",
+        "ko": "잠깐, 왜 이렇게 비싸?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘따라 왜 이렇게 졸리지?",
+        "en": "Why am I so sleepy today?"
+      },
+      {
+        "ko": "이 파일 왜 이렇게 느리게 열리지?",
+        "en": "Why is this file opening so slowly?"
+      },
+      {
+        "ko": "여기 왜 이렇게 춥지?",
+        "en": "Why is it so cold in here?"
+      }
+    ]
+  },
+  {
+    "day": 64,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "I'm tired of ~",
+    "meaning": "~(이/가) 지겨워",
+    "nuance": "'피곤하다(tired)'가 아니라 '질렸다 / 지긋지긋하다'는 뜻입니다. of 뒤에 명사나 동명사(-ing)가 옵니다. 'I'm sick of ~'보다 덜 거칩니다.",
+    "examples": [
+      {
+        "en": "I'm tired of sitting in traffic every morning.",
+        "ko": "매일 아침 차 막히는 데 앉아있는 거 지겨워."
+      },
+      {
+        "en": "I'm tired of eating the same lunch menu.",
+        "ko": "맨날 똑같은 점심 메뉴 먹는 거 지겨워."
+      },
+      {
+        "en": "I'm tired of making excuses.",
+        "ko": "변명하는 것도 이제 지겨워."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Another software update?",
+        "ko": "또 소프트웨어 업데이트야?"
+      },
+      {
+        "speaker": "B",
+        "en": "Ugh, I'm so tired of restarting my laptop.",
+        "ko": "아휴, 노트북 재부팅하는 거 진짜 지겨워."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 비 이제 지겨워.",
+        "en": "I'm tired of this rain."
+      },
+      {
+        "ko": "매일 야근하는 거 지겨워.",
+        "en": "I'm tired of working overtime every day."
+      },
+      {
+        "ko": "그 얘기 듣는 거 이제 지겨워.",
+        "en": "I'm tired of hearing about it."
+      }
+    ]
+  },
+  {
+    "day": 65,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "Didn't you say ~?",
+    "meaning": "~한다고 하지 않았어?",
+    "nuance": "상대가 전에 한 말과 지금 행동이 다를 때 부드럽게 짚거나 기억을 확인할 때 씁니다.",
+    "examples": [
+      {
+        "en": "Didn't you say you were on a diet?",
+        "ko": "너 다이어트 중이라고 하지 않았어?"
+      },
+      {
+        "en": "Didn't you say the meeting starts at two?",
+        "ko": "회의 2시에 시작한다고 하지 않았어?"
+      },
+      {
+        "en": "Didn't you say you already booked the hotel?",
+        "ko": "호텔 이미 예약했다고 하지 않았어?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I'm ordering a large pizza right now.",
+        "ko": "나 지금 라지 피자 시키는 중이야."
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, didn't you say you weren't hungry?",
+        "ko": "잠깐, 아까 배 안 고프다고 하지 않았어?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘 일찍 끝난다고 하지 않았어?",
+        "en": "Didn't you say you'd finish early today?"
+      },
+      {
+        "ko": "그 영화 이미 봤다고 하지 않았어?",
+        "en": "Didn't you say you already saw that movie?"
+      },
+      {
+        "ko": "차 안 가져온다고 하지 않았어?",
+        "en": "Didn't you say you weren't bringing your car?"
+      }
+    ]
+  },
+  {
+    "day": 66,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "What kind of ~ does that?",
+    "meaning": "무슨 ~이 그래?",
+    "nuance": "상식 밖의 행동이나 황당한 규정을 보고 어이없어할 때 쓰는 아주 자연스러운 리액션 패턴입니다.",
+    "examples": [
+      {
+        "en": "What kind of cafe doesn't have Wi-Fi?",
+        "ko": "무슨 카페에 와이파이가 없어?"
+      },
+      {
+        "en": "What kind of driver cuts in without signaling?",
+        "ko": "무슨 운전자가 깜빡이도 안 켜고 끼어들어?"
+      },
+      {
+        "en": "What kind of company charges for paper cups?",
+        "ko": "무슨 회사가 종이컵 돈을 받아?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "They canceled my reservation without even texting me.",
+        "ko": "문자 한 통 없이 내 예약을 취소해 버렸어."
+      },
+      {
+        "speaker": "B",
+        "en": "Seriously? What kind of place does that?",
+        "ko": "진짜? 무슨 가게가 그래?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "무슨 앱이 로그인할 때마다 꺼져?",
+        "en": "What kind of app crashes every time you log in?"
+      },
+      {
+        "ko": "무슨 사람이 말도 없이 약속을 깨?",
+        "en": "What kind of person cancels plans without saying anything?"
+      },
+      {
+        "ko": "무슨 식당이 7시에 문을 닫아?",
+        "en": "What kind of restaurant closes at seven?"
+      }
+    ]
+  },
+  {
+    "day": 67,
+    "chapter": 11,
+    "chapterTitle": "도무지 이해할 수 없는 상황에 대한 의문과 반응",
+    "pattern": "Who would ~ this?",
+    "meaning": "이걸 누가 ~할까?",
+    "nuance": "실제로 사람을 묻는 게 아니라 '아무도 안 그럴 텐데(이해 불가)'라는 반어적 감탄입니다.",
+    "examples": [
+      {
+        "en": "Who would pay 30,000 won for a single pizza like this?",
+        "ko": "이런 피자 한 판에 누가 3만 원이나 낼까?"
+      },
+      {
+        "en": "Who would design a door handle like this?",
+        "ko": "문손잡이를 누가 이렇게 디자인했을까?"
+      },
+      {
+        "en": "Who would wake up at 4 AM just to line up?",
+        "ko": "줄 서려고 누가 새벽 4시에 일어날까?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Look, they're selling mint-chocolate flavored ramen.",
+        "ko": "봐, 민트초코 맛 라면을 팔고 있어."
+      },
+      {
+        "speaker": "B",
+        "en": "Wait, who would actually buy this?",
+        "ko": "잠깐, 이걸 실제로 누가 사 먹을까?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이걸 누가 쓰겠어?",
+        "en": "Who would use this?"
+      },
+      {
+        "ko": "이 날씨에 누가 밖에서 기다릴까?",
+        "en": "Who would wait outside in this weather?"
+      },
+      {
+        "ko": "이걸 누가 믿을까?",
+        "en": "Who would believe this?"
+      }
+    ]
+  },
+  {
+    "day": 68,
+    "chapter": 12,
+    "chapterTitle": "왜 그런 건지, 그래서 어떤 일이 생기는지",
+    "pattern": "Why don't you just ~?",
+    "meaning": "그냥 ~하지 그래?",
+    "nuance": "고민하는 상대에게 '복잡하게 생각 말고 그냥 이렇게 해봐'라고 부담 없이 해결책을 제안할 때 씁니다.",
+    "examples": [
+      {
+        "en": "Why don't you just take a quick break?",
+        "ko": "그냥 잠깐 쉬지 그래?"
+      },
+      {
+        "en": "Why don't you just ask them directly?",
+        "ko": "그냥 직접 물어보지 그래?"
+      },
+      {
+        "en": "Why don't you just leave your car here and take the subway?",
+        "ko": "그냥 차 여기 두고 지하철 타지 그래?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I've been staring at this bug for two hours.",
+        "ko": "이 버그 두 시간째 쳐다보고 있어."
+      },
+      {
+        "speaker": "B",
+        "en": "Why don't you just step away and get some coffee?",
+        "ko": "그냥 잠깐 자리 비우고 커피나 한잔하고 오지 그래?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그냥 택시 타지 그래?",
+        "en": "Why don't you just take a taxi?"
+      },
+      {
+        "ko": "그냥 온라인으로 주문하지 그래?",
+        "en": "Why don't you just order it online?"
+      },
+      {
+        "ko": "그냥 내일 보내지 그래?",
+        "en": "Why don't you just send it tomorrow?"
+      }
+    ]
+  },
+  {
+    "day": 69,
+    "chapter": 12,
+    "chapterTitle": "왜 그런 건지, 그래서 어떤 일이 생기는지",
+    "pattern": "That's because ~",
+    "meaning": "~하니까 그렇지",
+    "nuance": "앞에서 나온 결과나 상황에 대한 이유를 받아칠 때 씁니다. 'Because ~'만 툭 던지는 것보다 훨씬 완결된 자연스러운 문장입니다.",
+    "examples": [
+      {
+        "en": "That's because you didn't get enough sleep.",
+        "ko": "잠을 충분히 못 자서 그렇지."
+      },
+      {
+        "en": "That's because today is a national holiday.",
+        "ko": "오늘 공휴일이라서 그렇지."
+      },
+      {
+        "en": "That's because we haven't updated the app yet.",
+        "ko": "우리가 아직 앱 업데이트를 안 해서 그렇지."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Why am I already hungry again?",
+        "ko": "나 왜 벌써 또 배고프지?"
+      },
+      {
+        "speaker": "B",
+        "en": "That's because you only had a salad for lunch.",
+        "ko": "점심에 샐러드만 먹었으니까 그렇지."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "네가 너무 빨리 운전해서 그렇지.",
+        "en": "That's because you drive too fast."
+      },
+      {
+        "ko": "지금 점심시간이라서 그렇지.",
+        "en": "That's because it's lunchtime right now."
+      },
+      {
+        "ko": "충전 케이블이 빠져 있어서 그렇지.",
+        "en": "That's because the charging cable is unplugged."
+      }
+    ]
+  },
+  {
+    "day": 70,
+    "chapter": 12,
+    "chapterTitle": "왜 그런 건지, 그래서 어떤 일이 생기는지",
+    "pattern": "This is why ~",
+    "meaning": "이래서 ~하는 거야",
+    "nuance": "That's because(뒤에 원인)와 정반대로, This is why 뒤에는 **결과**가 옵니다! '이래서 내가 늘 ~하잖아' 할 때 최고입니다.",
+    "examples": [
+      {
+        "en": "This is why I always leave ten minutes early.",
+        "ko": "이래서 내가 항상 10분 일찍 나오는 거야."
+      },
+      {
+        "en": "This is why we need a checklist.",
+        "ko": "이래서 우리가 체크리스트가 필요한 거야."
+      },
+      {
+        "en": "This is why I hate driving in the rain.",
+        "ko": "이래서 내가 비 오는 날 운전하기 싫어하는 거야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "The restaurant ran out of our favorite dish!",
+        "ko": "식당에 우리가 제일 좋아하는 메뉴 다 떨어졌대!"
+      },
+      {
+        "speaker": "B",
+        "en": "See? This is why I told you we should get here early.",
+        "ko": "봤지? 이래서 내가 일찍 오자고 한 거야."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이래서 백업이 중요한 거야.",
+        "en": "This is why backups are important."
+      },
+      {
+        "ko": "이래서 내가 여기 단골인 거야.",
+        "en": "This is why I'm a regular here."
+      },
+      {
+        "ko": "이래서 미리 예약해야 하는 거야.",
+        "en": "This is why you have to book ahead."
+      }
+    ]
+  },
+  {
+    "day": 71,
+    "chapter": 12,
+    "chapterTitle": "왜 그런 건지, 그래서 어떤 일이 생기는지",
+    "pattern": "Does that mean ~?",
+    "meaning": "그럼 ~인 거야?",
+    "nuance": "상대 말을 듣고 핵심 결론이나 나한테 미치는 영향을 확인 질문을 할 때 씁니다. 회의·일상 모두에서 활용도가 최상입니다.",
+    "examples": [
+      {
+        "en": "Does that mean we get to leave early today?",
+        "ko": "그럼 우리 오늘 일찍 퇴근할 수 있는 거야?"
+      },
+      {
+        "en": "Does that mean the deadline is pushed back?",
+        "ko": "그럼 마감일이 미뤄진 건가요?"
+      },
+      {
+        "en": "Does that mean we have to start over?",
+        "ko": "그럼 처음부터 다시 해야 하는 거야?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "The highway tunnel is closed for maintenance.",
+        "ko": "고속도로 터널이 보수 공사로 통제됐대."
+      },
+      {
+        "speaker": "B",
+        "en": "Does that mean we have to take the detour?",
+        "ko": "그럼 우회 도로로 가야 하는 거야?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그럼 무료라는 거야?",
+        "en": "Does that mean it's free?"
+      },
+      {
+        "ko": "그럼 내일 회의 취소된 거야?",
+        "en": "Does that mean tomorrow's meeting is canceled?"
+      },
+      {
+        "ko": "그럼 내가 다시 신청해야 하는 거야?",
+        "en": "Does that mean I have to apply again?"
+      }
+    ]
+  },
+  {
+    "day": 72,
+    "chapter": 12,
+    "chapterTitle": "왜 그런 건지, 그래서 어떤 일이 생기는지",
+    "pattern": "Just because ~ doesn't mean ...",
+    "meaning": "~하다고 해서 다 ...한 건 아니지",
+    "nuance": "논리적인 반박이나 균형 잡힌 의견을 말할 때 쓰는 핵심 문형입니다. 'Just because A, doesn't mean B' 리듬을 통째로 입에 붙이세요.",
+    "examples": [
+      {
+        "en": "Just because it's expensive doesn't mean it's good.",
+        "ko": "비싸다고 해서 다 좋은 건 아니지."
+      },
+      {
+        "en": "Just because I'm quiet doesn't mean I'm upset.",
+        "ko": "내가 조용하다고 해서 화난 건 아니야."
+      },
+      {
+        "en": "Just because it worked once doesn't mean it'll always work.",
+        "ko": "한 번 됐다고 해서 항상 잘 되는 건 아니지."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Everyone's buying that gadget, so it must be great.",
+        "ko": "다들 그 기기 사니까 엄청 좋을 거야."
+      },
+      {
+        "speaker": "B",
+        "en": "Just because it's popular doesn't mean you need it.",
+        "ko": "인기 많다고 해서 네한테 꼭 필요한 건 아니지."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "바쁘다고 해서 연락 못 하는 건 아니지.",
+        "en": "Just because you're busy doesn't mean you can't text."
+      },
+      {
+        "ko": "싸다고 해서 품질이 나쁜 건 아니야.",
+        "en": "Just because it's cheap doesn't mean the quality is bad."
+      },
+      {
+        "ko": "나이가 많다고 해서 항상 맞는 건 아니지.",
+        "en": "Just because someone is older doesn't mean they're always right."
+      }
+    ]
+  },
+  {
+    "day": 73,
+    "chapter": 13,
+    "chapterTitle": "의도한 것도 아니고, 알고 그런 것도 아니고",
+    "pattern": "Am I being too ~?",
+    "meaning": "내가 너무 ~하게 구는 건가?",
+    "nuance": "'Am I ~?'는 원래 성격을 묻지만, 진행형 'Am I being ~?'을 쓰면 '지금 이 상황에서 내가 너무 예민하게/까다롭게 구는 건가?'라는 일시적 태도를 묻게 됩니다.",
+    "examples": [
+      {
+        "en": "Am I being too picky about the design?",
+        "ko": "내가 디자인에 너무 까다롭게 구는 건가?"
+      },
+      {
+        "en": "Am I being too sensitive about this?",
+        "ko": "내가 이 일에 너무 예민하게 구는 건가?"
+      },
+      {
+        "en": "Am I being too pushy?",
+        "ko": "내가 너무 밀어붙이는 건가?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I asked them to tweak the spacing one more time. Am I being too picky?",
+        "ko": "간격 한 번만 더 손봐달라고 했는데, 나 너무 까다롭게 구는 건가?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not at all, details matter.",
+        "ko": "전혀 아니야, 디테일이 중요하잖아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "내가 너무 엄격하게 구는 건가?",
+        "en": "Am I being too strict?"
+      },
+      {
+        "ko": "내가 너무 걱정하는 건가?",
+        "en": "Am I being too cautious?"
+      },
+      {
+        "ko": "내가 너무 솔직하게 말한 건가?",
+        "en": "Am I being too blunt?"
+      }
+    ]
+  },
+  {
+    "day": 74,
+    "chapter": 13,
+    "chapterTitle": "의도한 것도 아니고, 알고 그런 것도 아니고",
+    "pattern": "It's not like ~",
+    "meaning": "~하는 것도 아닌데",
+    "nuance": "별일 아닌데 과하게 반응할 때 '뭐 ~하는 것도 아니잖아'라며 억울함이나 가벼움을 표현하는 원어민 최애 구어체입니다.",
+    "examples": [
+      {
+        "en": "It's not like we're in a huge hurry.",
+        "ko": "우리 엄청 급한 것도 아닌데."
+      },
+      {
+        "en": "It's not like I asked for a million dollars.",
+        "ko": "내가 무슨 큰돈을 요구한 것도 아닌데."
+      },
+      {
+        "en": "It's not like it happens every day.",
+        "ko": "매일 이런 일이 생기는 것도 아니잖아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you really buying a pastry at 10 PM?",
+        "ko": "밤 10시에 진짜 빵 사 먹는 거야?"
+      },
+      {
+        "speaker": "B",
+        "en": "Come on, it's not like I eat dessert every night.",
+        "ko": "에이, 내가 매일 밤 디저트 먹는 것도 아닌데."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "내가 일부러 그런 것도 아닌데.",
+        "en": "It's not like I did it on purpose."
+      },
+      {
+        "ko": "우리가 안 만날 것도 아닌데.",
+        "en": "It's not like we're never seeing each other again."
+      },
+      {
+        "ko": "공짜도 아닌데 서비스가 왜 이래.",
+        "en": "It's not like it's free."
+      }
+    ]
+  },
+  {
+    "day": 75,
+    "chapter": 13,
+    "chapterTitle": "의도한 것도 아니고, 알고 그런 것도 아니고",
+    "pattern": "I didn't mean to ~",
+    "meaning": "~하려던 게 아니었는데",
+    "nuance": "의도치 않은 실수로 사과하거나 오해를 풀 때 가장 진정성 있게 들리는 표현입니다. 'mean to + 동사원형'은 '~할 의도이다'라는 뜻입니다.",
+    "examples": [
+      {
+        "en": "I didn't mean to interrupt you.",
+        "ko": "말 끊으려던 게 아니었는데."
+      },
+      {
+        "en": "I didn't mean to wake you up.",
+        "ko": "깨우려던 게 아니었는데."
+      },
+      {
+        "en": "I didn't mean to make you wait so long.",
+        "ko": "이렇게 오래 기다리게 하려던 게 아니었어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Whoa, you scared me!",
+        "ko": "으악, 깜짝 놀랐잖아!"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh sorry! I didn't mean to startle you.",
+        "ko": "어 미안! 놀라게 하려던 게 아니었어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "네 기분 상하게 하려던 게 아니었어.",
+        "en": "I didn't mean to hurt your feelings."
+      },
+      {
+        "ko": "오해하게 만들려던 게 아니었어.",
+        "en": "I didn't mean to confuse you."
+      },
+      {
+        "ko": "늦으려던 게 아니었는데 차가 너무 막혔어.",
+        "en": "I didn't mean to be late, traffic was terrible."
+      }
+    ]
+  },
+  {
+    "day": 76,
+    "chapter": 13,
+    "chapterTitle": "의도한 것도 아니고, 알고 그런 것도 아니고",
+    "pattern": "I didn't know ~",
+    "meaning": "~한 줄 몰랐네",
+    "nuance": "방금 새로운 사실을 알게 됐을 때 쓰는 리액션입니다. 'I didn't know you ~' 형태로 상대의 의외의 면을 발견했을 때도 자주 씁니다.",
+    "examples": [
+      {
+        "en": "I didn't know this road was one-way.",
+        "ko": "이 길이 일방통행인 줄 몰랐네."
+      },
+      {
+        "en": "I didn't know you lived in this neighborhood.",
+        "ko": "네가 이 동네 사는 줄 몰랐네."
+      },
+      {
+        "en": "I didn't know it was going to get this cold.",
+        "ko": "이렇게 추워질 줄 몰랐네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I actually used to play the drums in college.",
+        "ko": "나 사실 대학 때 드럼 쳤었어."
+      },
+      {
+        "speaker": "B",
+        "en": "No way! I didn't know you played music.",
+        "ko": "설마! 네가 음악 하는 줄 몰랐네."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "오늘이 네 생일인 줄 몰랐어.",
+        "en": "I didn't know today was your birthday."
+      },
+      {
+        "ko": "여기가 예약제인 줄 몰랐네.",
+        "en": "I didn't know you needed a reservation here."
+      },
+      {
+        "ko": "그가 벌써 퇴사한 줄 몰랐어.",
+        "en": "I didn't know he already left the company."
+      }
+    ]
+  },
+  {
+    "day": 77,
+    "chapter": 13,
+    "chapterTitle": "의도한 것도 아니고, 알고 그런 것도 아니고",
+    "pattern": "I don't remember -ing",
+    "meaning": "~한 기억이 없는데",
+    "nuance": "과거에 이미 한 행동이 기억나지 않을 때는 remember 뒤에 반드시 -ing를 씁니다! (remember to는 '앞으로 할 일을 기억하다')",
+    "examples": [
+      {
+        "en": "I don't remember signing up for this newsletter.",
+        "ko": "이 뉴스레터 구독한 기억이 없는데."
+      },
+      {
+        "en": "I don't remember parking on the third floor.",
+        "ko": "3층에 주차한 기억이 없는데."
+      },
+      {
+        "en": "I don't remember saying that.",
+        "ko": "내가 그런 말 한 기억이 없는데."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "There's a weird charge on our card from last Friday.",
+        "ko": "지난 금요일 카드 내역에 이상한 결제가 있어."
+      },
+      {
+        "speaker": "B",
+        "en": "Huh, I don't remember buying anything there.",
+        "ko": "어, 거기서 뭐 산 기억이 없는데."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그 메일 받은 기억이 없는데.",
+        "en": "I don't remember getting that email."
+      },
+      {
+        "ko": "창문 열어둔 기억이 없는데.",
+        "en": "I don't remember leaving the window open."
+      },
+      {
+        "ko": "그 사람 만난 기억이 없는데.",
+        "en": "I don't remember meeting him."
+      }
+    ]
+  },
+  {
+    "day": 78,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "I have something to ~",
+    "meaning": "~할 게 있어",
+    "nuance": "구체적인 내용을 꺼내기 전 시선을 모으거나, 바쁜 이유를 설명할 때 씁니다. tell / ask / show / finish 등이 자주 붙습니다.",
+    "examples": [
+      {
+        "en": "I have something to tell you.",
+        "ko": "너한테 할 말이 있어."
+      },
+      {
+        "en": "I have something to take care of before lunch.",
+        "ko": "점심 전에 처리할 일이 있어."
+      },
+      {
+        "en": "I have something to ask you about the schedule.",
+        "ko": "일정 관련해서 물어볼 게 있어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hey, do you have a minute?",
+        "ko": "저기, 잠깐 시간 돼?"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure, what's up? Do you have something to show me?",
+        "ko": "응, 무슨 일이야? 보여줄 거 있어?"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "너한테 줄 게 있어.",
+        "en": "I have something to give you."
+      },
+      {
+        "ko": "오늘 저녁에 끝내야 할 게 있어.",
+        "en": "I have something to finish tonight."
+      },
+      {
+        "ko": "나 너랑 상의할 게 있어.",
+        "en": "I have something to discuss with you."
+      }
+    ]
+  },
+  {
+    "day": 79,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "have ~ left",
+    "meaning": "~가 남았네",
+    "nuance": "시간, 돈, 배터리, 휴가, 거리 등이 '얼마 남았다'고 말할 때 쓰는 압도적 빈도 표현입니다. 'have + 남은 양 + left' 어순을 기억하세요.",
+    "examples": [
+      {
+        "en": "We only have ten minutes left.",
+        "ko": "우리 딱 10분 남았네."
+      },
+      {
+        "en": "I have two days of vacation left this year.",
+        "ko": "올해 연차 이틀 남았어."
+      },
+      {
+        "en": "My phone has 15 percent battery left.",
+        "ko": "폰 배터리가 15퍼센트 남았네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How much longer until we get there?",
+        "ko": "거기 도착하려면 얼마나 더 남았어?"
+      },
+      {
+        "speaker": "B",
+        "en": "We have about 20 kilometers left.",
+        "ko": "한 20킬로미터쯤 남았어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "기름이 얼마 안 남았네.",
+        "en": "We don't have much gas left."
+      },
+      {
+        "ko": "할 일이 아직 많이 남았어.",
+        "en": "I still have a lot of work left."
+      },
+      {
+        "ko": "표가 딱 두 장 남았대.",
+        "en": "They only have two tickets left."
+      }
+    ]
+  },
+  {
+    "day": 80,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "only",
+    "meaning": "~밖에 없어",
+    "nuance": "한국어 '~밖에 없다'는 부정처럼 들리지만, 영어는 부정문 대신 긍정문에 'only'를 써서 깔끔하게 표현합니다.",
+    "examples": [
+      {
+        "en": "I only have cash on me.",
+        "ko": "나 현금밖에 없어."
+      },
+      {
+        "en": "It only takes five minutes on foot.",
+        "ko": "걸어서 5분밖에 안 걸려."
+      },
+      {
+        "en": "There's only one spot left in the lot.",
+        "ko": "주차장에 자리가 딱 하나밖에 안 남았어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did you get a lot of sleep?",
+        "ko": "잠 많이 잤어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not really, I only slept for four hours.",
+        "ko": "아니, 4시간밖에 못 잤어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "나 10분밖에 시간 없어.",
+        "en": "I only have ten minutes."
+      },
+      {
+        "ko": "딱 한 번밖에 안 가봤어.",
+        "en": "I've only been there once."
+      },
+      {
+        "ko": "이거 만 원밖에 안 해.",
+        "en": "It only costs ten thousand won."
+      }
+    ]
+  },
+  {
+    "day": 81,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "at least",
+    "meaning": "그래도",
+    "nuance": "'적어도(최소한)'라는 뜻도 있지만, 회화에서는 안 좋은 상황 속에서 위안을 찾을 때 문장 맨 앞에 'At least ~(그래도 ~하긴 하잖아)'로 엄청 자주 씁니다.",
+    "examples": [
+      {
+        "en": "At least it's not raining anymore.",
+        "ko": "그래도 비는 이제 안 오네."
+      },
+      {
+        "en": "At least we got a good parking spot.",
+        "ko": "그래도 주차 자리는 잘 잡았네."
+      },
+      {
+        "en": "At least we tried our best.",
+        "ko": "그래도 우리 최선은 다했잖아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Today was such a chaotic workday.",
+        "ko": "오늘 회사 진짜 정신없었어."
+      },
+      {
+        "speaker": "B",
+        "en": "I hear you. At least tomorrow is Friday!",
+        "ko": "맞아. 그래도 내일이 금요일이잖아!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그래도 늦지는 않았네.",
+        "en": "At least we're not late."
+      },
+      {
+        "ko": "그래도 음식은 맛있었어.",
+        "en": "At least the food was good."
+      },
+      {
+        "ko": "그래도 바람은 안 부네.",
+        "en": "At least it's not windy."
+      }
+    ]
+  },
+  {
+    "day": 82,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "If I'm lucky, I might ~",
+    "meaning": "잘하면 ~할 수도 있겠다",
+    "nuance": "확실하진 않지만 운이 따라주면 기대해 볼 만할 때 쓰는 낙관적이고 자연스러운 표현입니다.",
+    "examples": [
+      {
+        "en": "If I'm lucky, I might beat the rush hour.",
+        "ko": "잘하면 퇴근 정체를 피할 수도 있겠다."
+      },
+      {
+        "en": "If I'm lucky, I might finish before five.",
+        "ko": "잘하면 5시 전에 끝낼 수도 있겠다."
+      },
+      {
+        "en": "If we're lucky, we might get a window seat.",
+        "ko": "잘하면 창가 자리를 얻을 수도 있겠다."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Any chance you can join us for dinner?",
+        "ko": "저녁 같이 먹을 수 있을까?"
+      },
+      {
+        "speaker": "B",
+        "en": "If I'm lucky, I might wrap up early and meet you there.",
+        "ko": "잘하면 일찍 마무리하고 거기로 갈 수도 있겠어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "잘하면 오늘 일찍 집에 갈 수도 있겠다.",
+        "en": "If I'm lucky, I might get home early today."
+      },
+      {
+        "ko": "잘하면 취소표를 구할 수도 있겠어.",
+        "en": "If I'm lucky, I might get a canceled ticket."
+      },
+      {
+        "ko": "잘하면 비 오기 전에 도착할 수도 있겠다.",
+        "en": "If we're lucky, we might arrive before it rains."
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "Let's see if ~",
+    "meaning": "~인지 한번 보자",
+    "nuance": "직접 확인하거나 시도해 볼 때 혼잣말처럼 혹은 상대와 함께 쓰는 실전 표현입니다. if 뒤에 확인하고 싶은 내용을 붙입니다.",
+    "examples": [
+      {
+        "en": "Let's see if the store is still open.",
+        "ko": "가게 아직 열었는지 한번 보자."
+      },
+      {
+        "en": "Let's see if restarting fixes the issue.",
+        "ko": "재부팅하면 문제가 해결되는지 한번 보자."
+      },
+      {
+        "en": "Let's see if there's a faster route.",
+        "ko": "더 빠른 길이 있는지 한번 보자."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Is there any table available for four?",
+        "ko": "4명 앉을 자리 있나?"
+      },
+      {
+        "speaker": "B",
+        "en": "Let's see if we can book through the app.",
+        "ko": "앱으로 예약되는지 한번 보자."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그가 답장했는지 한번 보자.",
+        "en": "Let's see if he replied."
+      },
+      {
+        "ko": "내일 날씨 어떤지 한번 보자.",
+        "en": "Let's see what the weather is like tomorrow."
+      },
+      {
+        "ko": "여기에 주차할 수 있는지 한번 보자.",
+        "en": "Let's see if we can park here."
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "chapter": 14,
+    "chapterTitle": "있는 것, 남은 것, 할 수 있는 것",
+    "pattern": "might as well ~",
+    "meaning": "(어차피 이렇게 된 거) ~하지 뭐",
+    "nuance": "최선은 아니더라도 현재 상황상 그냥 그렇게 하는 게 낫겠다 싶을 때 쓰는 원어민 1티어 표현입니다. 'We might as well ~'로 자주 씁니다.",
+    "examples": [
+      {
+        "en": "Since we're already here, we might as well grab coffee.",
+        "ko": "어차피 여기까지 온 거, 커피나 한잔하지 뭐."
+      },
+      {
+        "en": "Traffic is dead stopped. I might as well listen to a podcast.",
+        "ko": "차가 아예 멈췄네. 이왕 이렇게 된 거 팟캐스트나 듣지 뭐."
+      },
+      {
+        "en": "It's almost noon, so we might as well eat lunch now.",
+        "ko": "거의 정오니까 그냥 지금 점심 먹지 뭐."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "We missed the express train by one minute.",
+        "ko": "급행열차 1분 차이로 놓쳤어."
+      },
+      {
+        "speaker": "B",
+        "en": "Well, we might as well get a snack while we wait.",
+        "ko": "뭐, 기다리는 김에 간식이나 사 먹지 뭐."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "어차피 비 맞은 거 그냥 걸어가지 뭐.",
+        "en": "We're already wet, so we might as well just walk."
+      },
+      {
+        "ko": "이왕 늦은 거 천천히 가지 뭐.",
+        "en": "We're already late, so we might as well take our time."
+      },
+      {
+        "ko": "기다리는 김에 이메일이나 확인하지 뭐.",
+        "en": "I might as well check my emails while waiting."
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "recommend",
+    "meaning": "~를 추천해",
+    "nuance": "중요한 문법 함정! 'recommend + 사람 + to'가 아니라 'recommend + 명사/-ing' 또는 'recommend (that) 주어 + 동사원형'으로 써야 자연스럽습니다.",
+    "examples": [
+      {
+        "en": "I really recommend this iced latte.",
+        "ko": "이 아이스 라떼 진짜 추천해."
+      },
+      {
+        "en": "What do you recommend around here?",
+        "ko": "이 근처에 뭐 추천하세요?"
+      },
+      {
+        "en": "I'd recommend leaving before eight.",
+        "ko": "8시 전에 출발하는 걸 추천해."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Any good lunch spots near the office?",
+        "ko": "회사 근처에 점심 맛집 있어요?"
+      },
+      {
+        "speaker": "B",
+        "en": "I'd recommend the noodle place across the street.",
+        "ko": "길 건너편 국숫집 추천해요."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "어떤 메뉴 추천하세요?",
+        "en": "What menu item do you recommend?"
+      },
+      {
+        "ko": "이 책 읽어보는 걸 추천해.",
+        "en": "I recommend reading this book."
+      },
+      {
+        "ko": "미리 예약하는 걸 추천해요.",
+        "en": "I'd recommend making a reservation in advance."
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "I would ~",
+    "meaning": "나라면 ~할 것 같아",
+    "nuance": "직접 명령하거나 가르치려 들지 않고 부드럽게 조언할 때 'I'd(I would) + 동사원형'을 씁니다. 뒤에 'if I were you'가 숨어 있는 뉘앙스입니다.",
+    "examples": [
+      {
+        "en": "I'd wait a couple more days before deciding.",
+        "ko": "나라면 결정하기 전에 며칠만 더 기다려 볼 것 같아."
+      },
+      {
+        "en": "I wouldn't worry too much about it.",
+        "ko": "나라면 그걸로 너무 걱정 안 할 거야."
+      },
+      {
+        "en": "I'd go with the simpler option.",
+        "ko": "나라면 더 단순한 옵션으로 갈 것 같아."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Should I repair my old laptop or buy a new one?",
+        "ko": "오래된 노트북 고칠까, 새로 살까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, I'd just get a new one at this point.",
+        "ko": "솔직히 이 시점이면 나라면 그냥 새로 살 것 같아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "나라면 그 제안 받아들일 것 같아.",
+        "en": "I'd take that offer."
+      },
+      {
+        "ko": "나라면 그냥 솔직하게 말할 것 같아.",
+        "en": "I'd just be honest with him."
+      },
+      {
+        "ko": "나라면 지금 안 살 것 같아.",
+        "en": "I wouldn't buy it right now."
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "Slow down. You're going to ~",
+    "meaning": "천천히 해. 그러다 ~해",
+    "nuance": "눈앞에서 사고나 실수가 날 것 같을 때 즉각 주의를 주는 패턴입니다. 'Careful. You're gonna ~'로도 자주 씁니다.",
+    "examples": [
+      {
+        "en": "Slow down. You're going to spill your coffee.",
+        "ko": "천천히 가. 그러다 커피 쏟겠다."
+      },
+      {
+        "en": "Slow down. You're going to burn yourself out.",
+        "ko": "좀 천천히 해. 그러다 번아웃 오겠어."
+      },
+      {
+        "en": "Careful. You're going to hit your head.",
+        "ko": "조심해. 그러다 머리 부딪히겠어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "I need to finish three decks before noon!",
+        "ko": "정오 전에 발표 자료 3개 끝내야 해!"
+      },
+      {
+        "speaker": "B",
+        "en": "Slow down. You're going to make mistakes if you rush.",
+        "ko": "천천히 해. 서두르다 실수하겠다."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "천천히 먹어. 그러다 체하겠다.",
+        "en": "Slow down. You're going to get an upset stomach."
+      },
+      {
+        "ko": "천천히 운전해. 그러다 출구 지나치겠어.",
+        "en": "Slow down. You're going to miss the exit."
+      },
+      {
+        "ko": "조심해. 그러다 미끄러지겠다.",
+        "en": "Be careful. You're going to slip."
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "Can I just ~? Or do I have to ~?",
+    "meaning": "그냥 ~해도 돼? 아니면 (꼭) ~해야 해?",
+    "nuance": "번거로운 절차를 줄일 수 있는지 확인할 때 쓰는 실전 만능 질문입니다. 공항, 병원, 회사, 은행 어디서나 쓸 수 있습니다.",
+    "examples": [
+      {
+        "en": "Can I just show the QR code? Or do I have to print it?",
+        "ko": "그냥 QR코드 보여드리면 되나요? 아니면 출력해야 하나요?"
+      },
+      {
+        "en": "Can I just email it to you? Or do I have to upload it?",
+        "ko": "그냥 이메일로 보내도 돼요? 아니면 업로드해야 해요?"
+      },
+      {
+        "en": "Can I just tap my card? Or do I have to insert it?",
+        "ko": "그냥 카드 찍어도 되나요? 아니면 꽂아야 하나요?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Can I just park out front? Or do I have to use the underground garage?",
+        "ko": "그냥 건물 앞에 주차해도 되나요? 아니면 지하 주차장을 써야 하나요?"
+      },
+      {
+        "speaker": "B",
+        "en": "You can just park right out front if there's a spot.",
+        "ko": "자리 있으면 그냥 앞에 대셔도 돼요."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "그냥 말로 설명해도 돼요? 아니면 서류로 내야 해요?",
+        "en": "Can I just explain it? Or do I have to submit a form?"
+      },
+      {
+        "ko": "그냥 여기 서명하면 돼요? 아니면 다 써야 해요?",
+        "en": "Can I just sign here? Or do I have to fill out everything?"
+      },
+      {
+        "ko": "그냥 전화로 취소해도 돼요? 아니면 직접 가야 해요?",
+        "en": "Can I just cancel by phone? Or do I have to go in person?"
+      }
+    ]
+  },
+  {
+    "day": 89,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "All I need to do is ~",
+    "meaning": "~하기만 하면 돼",
+    "nuance": "복잡해 보이는 일을 단순화해 '이것만 하면 끝!'이라고 정리할 때 씁니다. is 뒤에 'to'를 빼고 바로 동사원형을 붙이는 게 구어체 정석입니다.",
+    "examples": [
+      {
+        "en": "All I need to do is send one last email.",
+        "ko": "마지막 이메일 하나만 보내면 돼."
+      },
+      {
+        "en": "All you need to do is plug it in and press start.",
+        "ko": "코드 꽂고 시작 버튼만 누르면 돼."
+      },
+      {
+        "en": "All I need to do is survive this week.",
+        "ko": "이번 주만 잘 버티면 돼."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you almost ready for the trip?",
+        "ko": "여행 준비 거의 다 됐어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Almost! All I need to do is pack my chargers.",
+        "ko": "거의 다! 충전기만 챙기면 돼."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "사인만 하면 돼.",
+        "en": "All you need to do is sign."
+      },
+      {
+        "ko": "하루에 10분씩만 들으면 돼.",
+        "en": "All I need to do is listen for ten minutes a day."
+      },
+      {
+        "ko": "장보기만 하면 오늘 할 일 끝이야.",
+        "en": "All I need to do is grab groceries."
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "Do you want to ~? Or should we ~?",
+    "meaning": "~할래? 아니면 ~할까?",
+    "nuance": "두 가지 선택지를 깔끔하게 제시하며 상대 의사를 물을 때 씁니다. 'Do you want to'는 상대 선호를, 'should we'는 공동 결정을 묻습니다.",
+    "examples": [
+      {
+        "en": "Do you want to eat here? Or should we get takeout?",
+        "ko": "여기서 먹을래? 아니면 포장해 갈까?"
+      },
+      {
+        "en": "Do you want to drive? Or should we take the train?",
+        "ko": "차 끌고 갈래? 아니면 기차 탈까?"
+      },
+      {
+        "en": "Do you want to talk now? Or should we catch up tomorrow?",
+        "ko": "지금 얘기할래? 아니면 내일 다시 얘기할까?"
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you want to grab coffee first? Or should we head straight to the venue?",
+        "ko": "커피 먼저 마실래? 아니면 행사장으로 바로 갈까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Let's grab coffee on the way!",
+        "ko": "가는 길에 커피 테이크아웃하자!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "좀 더 있을래? 아니면 이제 슬슬 갈까?",
+        "en": "Do you want to stay a bit longer? Or should we head out?"
+      },
+      {
+        "ko": "한식 먹을래? 아니면 파스타 먹을까?",
+        "en": "Do you want to get Korean food? Or should we have pasta?"
+      },
+      {
+        "ko": "지금 결제할래? 아니면 나중에 나눠 낼까?",
+        "en": "Do you want to pay now? Or should we split it later?"
+      }
+    ]
+  },
+  {
+    "day": 91,
+    "chapter": 15,
+    "chapterTitle": "추천, 조언, 경고, 의견 묻기",
+    "pattern": "Any ~ is fine",
+    "meaning": "어느 ~든 상관없어",
+    "nuance": "약속 시간, 장소, 자리, 메뉴를 정할 때 상대에게 편하게 맞춰주는 매너 표현입니다. 뒤에 단수명사(time / day / seat / place)가 옵니다.",
+    "examples": [
+      {
+        "en": "Any time after three is fine with me.",
+        "ko": "3시 이후면 아무 때나 괜찮아요."
+      },
+      {
+        "en": "Any seat is fine.",
+        "ko": "어느 자리든 상관없어요."
+      },
+      {
+        "en": "Any day next week is fine.",
+        "ko": "다음 주 아무 요일이나 괜찮아요."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Where should we meet for lunch?",
+        "ko": "점심 어디서 만날까?"
+      },
+      {
+        "speaker": "B",
+        "en": "Any place near the station is fine with me.",
+        "ko": "역 근처면 아무 데나 상관없어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "어느 색이든 상관없어.",
+        "en": "Any color is fine."
+      },
+      {
+        "ko": "내일 아무 시간이나 괜찮아.",
+        "en": "Any time tomorrow is fine."
+      },
+      {
+        "ko": "어떤 커피든 괜찮아.",
+        "en": "Any coffee is fine with me."
+      }
+    ]
+  },
+  {
+    "day": 92,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "as ~ as I can",
+    "meaning": "최대한 ~하고 있어",
+    "nuance": "능력이 닿는 선에서 최선을 다한다는 뉘앙스입니다. 'as fast/often/much/early as I can' 조합이 입에 붙으면 표현력이 확 넓어집니다.",
+    "examples": [
+      {
+        "en": "I'm driving as carefully as I can.",
+        "ko": "최대한 조심해서 운전하고 있어."
+      },
+      {
+        "en": "I try to practice English as often as I can.",
+        "ko": "최대한 자주 영어 연습하려고 해."
+      },
+      {
+        "en": "I'll get back to you as soon as I can.",
+        "ko": "최대한 빨리 답변드릴게요."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you still cutting down on sugar?",
+        "ko": "아직도 당 줄이고 있어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yep, as much as I can.",
+        "ko": "응, 최대한 줄이고 있어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "최대한 빨리 갈게.",
+        "en": "I'll get there as fast as I can."
+      },
+      {
+        "ko": "최대한 간단하게 설명할게.",
+        "en": "I'll explain it as simply as I can."
+      },
+      {
+        "ko": "최대한 일찍 자려고 해.",
+        "en": "I try to go to bed as early as I can."
+      }
+    ]
+  },
+  {
+    "day": 93,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "no matter how ~",
+    "meaning": "아무리 ~해도",
+    "nuance": "'no matter how + 형용사/부사 + 주어 + 동사' 어순이 핵심입니다. 아무리 노력하거나 상황이 어떻든 결과가 안 바뀔 때 씁니다.",
+    "examples": [
+      {
+        "en": "No matter how hard I try, I can't wake up early.",
+        "ko": "아무리 노력해도 일찍 못 일어나겠어."
+      },
+      {
+        "en": "No matter how busy I get, I never skip coffee.",
+        "ko": "아무리 바빠도 커피는 절대 안 걸러."
+      },
+      {
+        "en": "No matter how tired you are, drive safely.",
+        "ko": "아무리 피곤해도 안전 운전해."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Still stuck on that accent?",
+        "ko": "아직도 그 발음 잘 안 돼?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, no matter how many times I repeat it, it sounds weird.",
+        "ko": "응, 아무리 여러 번 따라 해도 이상하게 들려."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "아무리 바빠도 밥은 챙겨 먹어.",
+        "en": "No matter how busy you are, make sure to eat."
+      },
+      {
+        "ko": "아무리 비싸도 이건 살 가치가 있어.",
+        "en": "No matter how expensive it is, it's worth it."
+      },
+      {
+        "ko": "아무리 오래 걸려도 끝낼 거야.",
+        "en": "No matter how long it takes, I'll finish it."
+      }
+    ]
+  },
+  {
+    "day": 94,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "The -er the better",
+    "meaning": "~할수록 좋아",
+    "nuance": "짧고 강렬해서 일상과 비즈니스에서 모두 사랑받는 표현입니다. 'The sooner the better(빠를수록 좋아)'는 무조건 외워두세요.",
+    "examples": [
+      {
+        "en": "The sooner the better.",
+        "ko": "빠를수록 좋지."
+      },
+      {
+        "en": "The simpler the better.",
+        "ko": "단순할수록 좋아."
+      },
+      {
+        "en": "When it comes to luggage, the lighter the better.",
+        "ko": "짐은 가벼울수록 좋지."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "When do you need the draft?",
+        "ko": "초안 언제까지 필요해요?"
+      },
+      {
+        "speaker": "B",
+        "en": "The earlier the better, ideally before lunch.",
+        "ko": "빠를수록 좋아요, 가급적 점심 전이면 좋겠어요."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "가까울수록 좋지.",
+        "en": "The closer the better."
+      },
+      {
+        "ko": "클수록 좋아.",
+        "en": "The bigger the better."
+      },
+      {
+        "ko": "많을수록 좋지.",
+        "en": "The more the better."
+      }
+    ]
+  },
+  {
+    "day": 95,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "-er than I thought",
+    "meaning": "생각보다 ~하네",
+    "nuance": "기대나 예상과 실제가 다를 때 가장 먼저 써야 할 표현입니다. '비교급 + than I thought' 또는 'than I expected'로 씁니다.",
+    "examples": [
+      {
+        "en": "It's warmer than I thought today.",
+        "ko": "오늘 생각보다 따뜻하네."
+      },
+      {
+        "en": "This shortcut is way faster than I thought.",
+        "ko": "이 지름길 생각보다 훨씬 빠르네."
+      },
+      {
+        "en": "The task was easier than I thought.",
+        "ko": "그 일 생각보다 쉬웠어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How was the new Korean BBQ place?",
+        "ko": "새로 생긴 고깃집 어땠어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Honestly, it was better than I thought!",
+        "ko": "솔직히 생각보다 훨씬 괜찮았어!"
+      }
+    ],
+    "drills": [
+      {
+        "ko": "생각보다 무겁네.",
+        "en": "It's heavier than I thought."
+      },
+      {
+        "ko": "생각보다 빨리 끝났네.",
+        "en": "It finished earlier than I thought."
+      },
+      {
+        "ko": "생각보다 가까운데?",
+        "en": "It's closer than I thought."
+      }
+    ]
+  },
+  {
+    "day": 96,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "not as ~ as I thought",
+    "meaning": "생각보다 ~하지 않네",
+    "nuance": "부정적인 예상이나 과장된 소문이 실제로는 별거 아닐 때 '생각만큼 ~하진 않네'라고 안도하거나 평가할 때 씁니다.",
+    "examples": [
+      {
+        "en": "Traffic isn't as bad as I thought.",
+        "ko": "차가 생각보다 안 막히네."
+      },
+      {
+        "en": "This dish isn't as spicy as I thought.",
+        "ko": "이 음식 생각보다 안 맵네."
+      },
+      {
+        "en": "Using that tool isn't as hard as I thought.",
+        "ko": "그 툴 쓰는 거 생각보다 안 어렵네."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Was the hike brutal?",
+        "ko": "등산 엄청 힘들었어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, it wasn't as tough as I thought.",
+        "ko": "사실 생각만큼 힘들진 않았어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "생각보다 안 춥네.",
+        "en": "It's not as cold as I thought."
+      },
+      {
+        "ko": "생각보다 안 비싸네.",
+        "en": "It's not as expensive as I thought."
+      },
+      {
+        "ko": "생각보다 사람이 안 많네.",
+        "en": "It's not as crowded as I thought."
+      }
+    ]
+  },
+  {
+    "day": 97,
+    "chapter": 16,
+    "chapterTitle": "비교와 정도 표현을 활용해 내 생각 말하기",
+    "pattern": "be used to ~",
+    "meaning": "~에 익숙해",
+    "nuance": "to가 전치사라서 뒤에 명사 또는 동명사(-ing)가 옵니다! ('used to + 동사원형(예전에 ~하곤 했다)'과 헷갈리지 마세요!)",
+    "examples": [
+      {
+        "en": "I'm used to driving long distances.",
+        "ko": "장거리 운전하는 거 익숙해."
+      },
+      {
+        "en": "I'm still not used to waking up at six.",
+        "ko": "6시에 일어나는 건 아직도 안 익숙해."
+      },
+      {
+        "en": "You'll get used to the new system quickly.",
+        "ko": "새 시스템에 금방 익숙해질 거야."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Doesn't the commute wear you out?",
+        "ko": "출퇴근 길 안 지쳐?"
+      },
+      {
+        "speaker": "B",
+        "en": "Not anymore. I'm used to it now.",
+        "ko": "이젠 안 그래. 익숙해졌어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "매운 음식에 익숙해.",
+        "en": "I'm used to spicy food."
+      },
+      {
+        "ko": "혼자 일하는 거 익숙해.",
+        "en": "I'm used to working alone."
+      },
+      {
+        "ko": "이 추위엔 아직 안 익숙해.",
+        "en": "I'm not used to this cold weather yet."
+      }
+    ]
+  },
+  {
+    "day": 98,
+    "chapter": 17,
+    "chapterTitle": "의도가 살아나는 부사들",
+    "pattern": "surprisingly",
+    "meaning": "의외로",
+    "nuance": "예상을 깨고 괜찮거나 독특할 때 형용사 앞이나 문장 맨 앞에 붙이면 말맛이 확 살아납니다.",
+    "examples": [
+      {
+        "en": "The highway was surprisingly clear this morning.",
+        "ko": "오늘 아침 고속도로가 의외로 뻥 뚫려 있었어."
+      },
+      {
+        "en": "That low-calorie ice cream is surprisingly good.",
+        "ko": "그 저칼로리 아이스크림 의외로 맛있어."
+      },
+      {
+        "en": "Surprisingly, nobody complained about the change.",
+        "ko": "의외로 그 변경에 아무도 불만을 안 냈어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "How did the interview go?",
+        "ko": "면접 어땠어?"
+      },
+      {
+        "speaker": "B",
+        "en": "It was surprisingly relaxed. We just had a good chat.",
+        "ko": "의외로 편안했어. 그냥 좋은 대화 나눈 느낌이었어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "이 영화 의외로 재밌네.",
+        "en": "This movie is surprisingly fun."
+      },
+      {
+        "ko": "그 사람 의외로 친절하더라.",
+        "en": "He was surprisingly friendly."
+      },
+      {
+        "ko": "의외로 금방 끝났어.",
+        "en": "Surprisingly, it finished quickly."
+      }
+    ]
+  },
+  {
+    "day": 99,
+    "chapter": 17,
+    "chapterTitle": "의도가 살아나는 부사들",
+    "pattern": "obviously",
+    "meaning": "확실히",
+    "nuance": "'딱 봐도 명백하게 / 당연히'라는 뜻으로, 굳이 말 안 해도 뻔한 사실에 힘을 실을 때 문장 앞이나 동사 앞에 씁니다.",
+    "examples": [
+      {
+        "en": "Obviously, safety comes first when driving.",
+        "ko": "당연히 운전할 땐 안전이 최우선이지."
+      },
+      {
+        "en": "He's obviously put a lot of effort into this.",
+        "ko": "그 사람이 여기에 공을 많이 들인 게 확실히 보여."
+      },
+      {
+        "en": "Obviously, we need to double-check the budget.",
+        "ko": "확실히 예산을 한 번 더 확인해야 해."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Do you think she liked the gift?",
+        "ko": "그녀가 선물 마음에 들어 한 것 같아?"
+      },
+      {
+        "speaker": "B",
+        "en": "Obviously! She's been wearing it all day.",
+        "ko": "당연하지! 하루 종일 하고 있잖아."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "확실히 실력이 늘었네.",
+        "en": "You've obviously improved."
+      },
+      {
+        "ko": "당연히 나도 가고 싶지.",
+        "en": "Obviously, I want to go too."
+      },
+      {
+        "ko": "확실히 뭔가 잘못됐어.",
+        "en": "Something is obviously wrong."
+      }
+    ]
+  },
+  {
+    "day": 100,
+    "chapter": 17,
+    "chapterTitle": "의도가 살아나는 부사들",
+    "pattern": "thoroughly",
+    "meaning": "꼼꼼하게",
+    "nuance": "단순히 조심히(carefully)를 넘어 '빠짐없이 철저하게 / 속속들이'라는 프로페셔널한 느낌을 줍니다. 발음은 '써로울리(THUH-roh-lee)'입니다.",
+    "examples": [
+      {
+        "en": "Let's review the contract thoroughly before signing.",
+        "ko": "서명하기 전에 계약서를 꼼꼼하게 검토하자."
+      },
+      {
+        "en": "She explained every single step thoroughly.",
+        "ko": "그녀가 모든 단계를 하나도 빠짐없이 꼼꼼하게 설명해 줬어."
+      },
+      {
+        "en": "I thoroughly enjoyed the whole 100-day journey.",
+        "ko": "100일 여정 전체를 정말 온전히 즐겼어."
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Did the mechanic check the brakes?",
+        "ko": "정비사가 브레이크 확인했어?"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, he inspected the whole car thoroughly.",
+        "ko": "응, 차 전체를 꼼꼼하게 다 점검해 줬어."
+      }
+    ],
+    "drills": [
+      {
+        "ko": "문서를 꼼꼼하게 읽어봤어.",
+        "en": "I read the document thoroughly."
+      },
+      {
+        "ko": "방을 구석구석 꼼꼼하게 청소했어.",
+        "en": "I cleaned the room thoroughly."
+      },
+      {
+        "ko": "출발 전에 타이어를 꼼꼼하게 확인하자.",
+        "en": "Let's check the tires thoroughly before leaving."
+      }
+    ]
+  }
+]
